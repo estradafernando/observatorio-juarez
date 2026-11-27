@@ -38,3 +38,7 @@ Los reportes incluyen meteorología histórica pronosticada, recomendaciones de 
 ## Ajustes para iPhone 18 Pro
 
 Cada objetivo de las guías incluye una sección con ajustes iniciales de la Cámara nativa y, separadamente, parámetros orientativos para apps con control manual (ISO, obturación, enfoque y balance de blancos). No todas las opciones de la app nativa son controles manuales directos. Los ajustes dependen de la luz, el objetivo y la forma de acoplar el teléfono al telescopio.
+
+## Dos equipos para cada toma
+
+Todas las observaciones muestran dos paneles: SV305 (exposición, ganancia, formato, montaje y procesamiento) e iPhone 18 Pro (cámara nativa, app manual y accesorios). Si una toma no es viable con la óptica propuesta, se muestra **N/A** y el motivo. El cúmulo M45 completo en una sola toma de SV305 y Celestron 114 figura como N/A, pero se indican posibles capturas parciales.

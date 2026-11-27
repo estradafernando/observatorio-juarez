@@ -40,7 +40,17 @@
         "objetivo": "Planeta brillante mediante adaptador al ocular",
         "nativa": "Usa adaptador rígido al ocular y trípode/montura estable; graba video con 4K/30 fps o 1080p/60 fps si los permite el equipo, elige la cámara apropiada sin zoom digital innecesario y bloquea enfoque y exposición (AE/AF) sobre el planeta. Baja exposición hasta distinguir el disco; no uses modo Noche para video planetario.",
         "manual": "App de video con controles manuales: 1/60–1/250 s, ISO 25–200, enfoque bloqueado, balance de blancos fijo 4500–5500 K, 30–60 fps según iluminación. Para Venus y Júpiter brillantes usa velocidades mayores; para Saturno podría requerirse más ISO o velocidad menor.",
-        "nota": "Para detalles de bandas y anillos, prioriza la SV305: el iPhone sirve como alternativa para fotografía afocal o paisajes con planetas."
+        "nota": "Para detalles de bandas y anillos, prioriza la SV305: el iPhone sirve como alternativa para fotografía afocal o paisajes con planetas.",
+        "estado": "Disponible",
+        "requisito": "Adaptador afocal firme al ocular para detalles del disco planetario; sin telescopio, N/A para detalles."
+      },
+      "sv305": {
+        "estado": "Disponible",
+        "exposicion": "15–40 ms para disco; 0.5–2 s para satélites débiles (tomas separadas)",
+        "ganancia": "Media-alta; alta para lunas tenues",
+        "formato": "SER de 120–180 s para el disco",
+        "montaje": "Foco primario o Barlow 2×, si el seeing lo permite",
+        "procesamiento": "Apilar 20–30 % de mejores cuadros; no sobreexponer los anillos."
       }
     },
     {
@@ -60,7 +70,17 @@
         "objetivo": "Luna con detalle sin quemar zonas brillantes",
         "nativa": "Modo Foto, desactiva el modo Noche cuando sobreexponga, toca la Luna y baja manualmente el control de exposición hasta conservar textura. Usa trípode, temporizador de 3 s, ProRAW si está disponible y evita el zoom digital excesivo.",
         "manual": "App manual: ISO 25–100, exposición inicial 1/250–1/1000 s para Luna brillante, enfoque manual a infinito ajustado con vista ampliada, balance de blancos 4500–5500 K. Ajusta según histograma; con adaptador al ocular pueden cambiar los valores.",
-        "nota": "El teléfono a pulso o con mucho zoom no sustituye la cámara SV305 para cráteres pequeños."
+        "nota": "El teléfono a pulso o con mucho zoom no sustituye la cámara SV305 para cráteres pequeños.",
+        "estado": "Disponible",
+        "requisito": "Adaptador al ocular para detalles lunares finos; sin él, fotografiar el disco completo."
+      },
+      "sv305": {
+        "estado": "Disponible",
+        "exposicion": "1–5 ms",
+        "ganancia": "Baja; histograma 60–75 %",
+        "formato": "SER, 1,000–2,000 cuadros",
+        "montaje": "Foco primario del Celestron 114",
+        "procesamiento": "Apilar 15–30 % de cuadros; enfocar sobre el terminador."
       }
     },
     {
@@ -80,7 +100,17 @@
         "objetivo": "Planeta brillante mediante adaptador al ocular",
         "nativa": "Usa adaptador rígido al ocular y trípode/montura estable; graba video con 4K/30 fps o 1080p/60 fps si los permite el equipo, elige la cámara apropiada sin zoom digital innecesario y bloquea enfoque y exposición (AE/AF) sobre el planeta. Baja exposición hasta distinguir el disco; no uses modo Noche para video planetario.",
         "manual": "App de video con controles manuales: 1/60–1/250 s, ISO 25–200, enfoque bloqueado, balance de blancos fijo 4500–5500 K, 30–60 fps según iluminación. Para Venus y Júpiter brillantes usa velocidades mayores; para Saturno podría requerirse más ISO o velocidad menor.",
-        "nota": "Para detalles de bandas y anillos, prioriza la SV305: el iPhone sirve como alternativa para fotografía afocal o paisajes con planetas."
+        "nota": "Para detalles de bandas y anillos, prioriza la SV305: el iPhone sirve como alternativa para fotografía afocal o paisajes con planetas.",
+        "estado": "Disponible",
+        "requisito": "Adaptador afocal firme al ocular para detalles del disco planetario; sin telescopio, N/A para detalles."
+      },
+      "sv305": {
+        "estado": "Disponible",
+        "exposicion": "5–15 ms para Júpiter; ajustar independientemente para Marte",
+        "ganancia": "Media",
+        "formato": "SER, 60–90 s por planeta",
+        "montaje": "Celestron 114 + SV305; Barlow 2× opcional",
+        "procesamiento": "Apilar 20–30 % de cuadros; grabar planetas por separado."
       }
     },
     {
@@ -100,7 +130,13 @@
         "objetivo": "Campo amplio de estrellas y constelaciones",
         "nativa": "Cámara principal 1×; trípode estable; flash desactivado; modo Noche activado y tiempo más largo que permita la app (hasta 30 s si aparece esa opción); temporizador 3 s; ProRAW si está disponible. Enfoque sobre una estrella brillante y no uses zoom digital.",
         "manual": "Si usas una app con controles manuales: enfoque a infinito comprobado visualmente, ISO 800–1600, exposición 5–10 s sobre trípode fijo, balance de blancos 3800–4500 K y RAW/DNG cuando la aplicación lo permita. Si ves trazos estelares, reduce a 2–5 s.",
-        "nota": "La nebulosidad azul de M45 suele requerir seguimiento y apilamiento; no esperes capturarla fácilmente en una sola foto."
+        "nota": "La nebulosidad azul de M45 suele requerir seguimiento y apilamiento; no esperes capturarla fácilmente en una sola foto.",
+        "estado": "Disponible",
+        "requisito": "Trípode para fotografía de campo amplio."
+      },
+      "sv305": {
+        "estado": "N/A",
+        "motivo": "N/A para encuadrar todo M45 en una sola toma con el Celestron 114 y SV305: el campo es demasiado estrecho. Para regiones parciales: exposiciones de 2–10 s, ganancia media y apilamiento, siempre que exista seguimiento."
       }
     }
   ],
