@@ -45,3 +45,12 @@ Todas las observaciones muestran dos paneles: SV305 (exposición, ganancia, form
 
 ## Fotografías por sesión
 Cada guía incluye una galería y el enlace **Subir fotografías en GitHub**. El enlace abre el cargador oficial de GitHub para la carpeta `fotos/AAAA/MM/DD/` de la sesión. GitHub realiza la autenticación. El sitio no almacena tokens. Las imágenes JPG, JPEG, PNG, WebP o GIF aparecen en la galería luego de hacer commit en main. Las fotos son públicas. Quita datos GPS y comprime imágenes grandes. Para fechas nuevas debe crearse primero la carpeta (por ejemplo con `.gitkeep`) antes de usar el enlace.
+
+
+## Navegación por objeto
+
+Desde la página principal se abre `objetos.html` y luego `objeto.html?objeto=luna`, por ejemplo. Se muestran fotografías de ese objeto agrupadas por fecha. La galería lee el árbol público del repositorio mediante la API de GitHub, sin base de datos.
+
+Para clasificar fotografías, súbelas a `fotos/AAAA/MM/DD/` con el nombre `objeto__descripcion.jpg` (dos guiones bajos). Identificadores reconocidos: `luna`, `saturno`, `jupiter`, `marte`, `venus`, `pleyades`, `orion`, `via-lactea`, `otros`. Por ejemplo `saturno__anillos-01.jpg` o `pleyades__m45.jpg`. Archivos sin prefijo se mostrarán en «Sin clasificar»; los prefijos desconocidos, en «Otros».
+
+La lectura pública está sujeta a límites de la API de GitHub. El sitio no introduce imágenes de muestra; las categorías permanecen vacías hasta que se suban fotografías reales.
