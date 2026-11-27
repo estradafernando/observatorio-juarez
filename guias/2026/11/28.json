@@ -5,7 +5,21 @@
   "resumen": "Se pronosticó mejor visibilidad al anochecer por salida lunar más tardía y cielo mayormente despejado desde las 20:00.",
   "luna": {
     "iluminacion": "~74–77 %",
-    "salida": "21:38"
+    "salida": "21:38",
+    "caracteristicas": [
+      {
+        "nombre": "Theophilus",
+        "detalle": "Picos centrales; comprobar proximidad al terminador."
+      },
+      {
+        "nombre": "Posidonius",
+        "detalle": "Fracturas interiores si la iluminación lo permite."
+      },
+      {
+        "nombre": "Mare Serenitatis",
+        "detalle": "Llanura basáltica y relieve circundante."
+      }
+    ]
   },
   "meteorologia": "Pronóstico original: nubes intermitentes al anochecer, mayormente despejado de 20:00 a la madrugada, probabilidad nocturna de lluvia 0 %. Temperaturas aproximadas entre 19 °C a las 20:00 y 9 °C hacia las 05:00. Pronóstico orientativo.",
   "objetivos": [
@@ -13,31 +27,71 @@
       "nombre": "Saturno y sus satélites",
       "horario": "20:00–21:00",
       "descripcion": "Anillos y búsqueda de Titán y Jápeto. La detección de Jápeto con 114 mm es exigente.",
-      "fotografia": "SV305: 15–40 ms para Saturno; para satélites débiles probar 0.5–2 s y ganancia alta."
+      "fotografia": "SV305: 15–40 ms para Saturno; para satélites débiles probar 0.5–2 s y ganancia alta.",
+      "posicion": {
+        "hora": "20:00",
+        "acimut": 176,
+        "altura": 59,
+        "direccion": "Sur"
+      },
+      "tipo": "Planetaria",
+      "tecnica": "Enfoca con cuidado, toma varios videos cortos y compara resultados; las lunas débiles requieren exposición más larga que el disco."
     },
     {
       "nombre": "Pléyades (M45)",
       "horario": "20:30–21:30",
       "descripcion": "Cúmulo de estrellas hacia el este, aprovechando la ventana sin Luna.",
-      "fotografia": "Trípode e iPhone 16 para el cúmulo completo; con SV305 realizar tomas de 2–10 s si el seguimiento lo permite."
+      "fotografia": "Trípode e iPhone 16 para el cúmulo completo; con SV305 realizar tomas de 2–10 s si el seguimiento lo permite.",
+      "posicion": {
+        "hora": "20:30",
+        "acimut": 90,
+        "altura": 52,
+        "direccion": "Este"
+      },
+      "tipo": "Cielo profundo",
+      "tecnica": "La Luna brillante reduce el contraste: usa el intervalo anterior a su salida, toma varias exposiciones y apílalas. La SV305 ofrece campo muy estrecho para encuadrar el cúmulo completo."
     },
     {
       "nombre": "Luna gibosa menguante",
       "horario": "23:30–02:00",
       "descripcion": "Explorar Theophilus, Posidonius y Mare Serenitatis; la posición exacta del terminador condiciona las sombras.",
-      "fotografia": "SV305: 1–5 ms, ganancia baja y video de unos 2,000 fotogramas."
+      "fotografia": "SV305: 1–5 ms, ganancia baja y video de unos 2,000 fotogramas.",
+      "posicion": {
+        "hora": "23:30",
+        "acimut": 81,
+        "altura": 22,
+        "direccion": "Este"
+      },
+      "tipo": "Lunar",
+      "tecnica": "Enfoca sobre el terminador, evita zonas sobreexpuestas y apila los mejores cuadros en AutoStakkert o software similar."
     },
     {
       "nombre": "Júpiter y Marte",
       "horario": "04:30–05:15 del domingo",
       "descripcion": "Observación planetaria de madrugada.",
-      "fotografia": "Júpiter con SV305: 5–15 ms y capturas de hasta 90 s."
+      "fotografia": "Júpiter con SV305: 5–15 ms y capturas de hasta 90 s.",
+      "posicion": {
+        "hora": "04:30 (domingo)",
+        "acimut": 140,
+        "altura": 67,
+        "direccion": "Sureste"
+      },
+      "tipo": "Planetaria",
+      "tecnica": "Usa vídeos breves con exposición ajustada al histograma; apila cuadros y afina suavemente en posprocesado."
     },
     {
       "nombre": "Venus",
       "horario": "05:15–06:15 del domingo",
       "descripcion": "Observar su fase cerca de la fecha indicada de máximo brillo.",
-      "fotografia": "SV305: 1–5 ms y baja ganancia; ajustar para no saturar el disco."
+      "fotografia": "SV305: 1–5 ms y baja ganancia; ajustar para no saturar el disco.",
+      "posicion": {
+        "hora": "05:30 (domingo)",
+        "acimut": 117,
+        "altura": 22,
+        "direccion": "Este-sureste"
+      },
+      "tipo": "Planetaria",
+      "tecnica": "Evita saturar el disco, comprueba el enfoque y nunca apuntes el telescopio cerca del Sol sin protección certificada."
     }
   ],
   "programa": [
@@ -66,5 +120,29 @@
       "actividad": "Venus al amanecer"
     }
   ],
-  "advertencia": "Adaptado del reporte original para el sábado 28 de noviembre de 2026; los datos fueron pronósticos y algunas efemérides no se han verificado de nuevo. No se presentan como observaciones medidas."
+  "advertencia": "Adaptado del reporte original para el sábado 28 de noviembre de 2026; los datos fueron pronósticos y algunas efemérides no se han verificado de nuevo. No se presentan como observaciones medidas. Posiciones calculadas para una hora puntual, no para todo el intervalo. Los datos meteorológicos son pronósticos históricos.",
+  "posiciones": {
+    "lugar": "Ciudad Juárez, Chihuahua, México",
+    "latitud": 31.6904,
+    "longitud": -106.4245,
+    "zona_horaria": "America/Ciudad_Juarez",
+    "metodo": "Coordenadas horizontales aproximadas calculadas con Swiss Ephemeris; acimut desde norte en sentido horario, altura geométrica sobre horizonte ideal. Pléyades: coordenadas ecuatoriales aproximadas del centro del cúmulo. Pueden diferir por relieve, refracción atmosférica, ubicación exacta y segundos de cálculo.",
+    "fuentes": [
+      "https://www.astro.com/swisseph/swephprg.htm",
+      "https://www.timeanddate.com/astronomy/horizontal-coordinate-system.html"
+    ]
+  },
+  "equipo": [
+    "Telescopio Celestron 114 EQ",
+    "Montura EXOS Nano (si está motorizada, el seguimiento permitirá exposiciones más largas)",
+    "Cámara SV305",
+    "iPhone 16 y trípode para campos amplios"
+  ],
+  "condiciones": {
+    "ventana": "18:30–21:30 para cielo profundo antes de la salida de la Luna; de 20:00 en adelante mejora la nubosidad prevista.",
+    "luz_lunar": "Luna gibosa menguante, algo menos iluminada y con salida más tardía; ventana oscura más favorable que el viernes.",
+    "nubosidad": "Pronóstico original: nubosidad intermitente al anochecer y cielo mayormente despejado desde las 20:00. Porcentaje horario exacto no verificado.",
+    "temperatura": "Pronóstico del reporte original: 19 °C a las 20:00, 14 °C a medianoche y 9 °C alrededor de las 05:00.",
+    "seeing": "Sin pronóstico fiable de seeing verificado; evaluar la turbulencia con una estrella brillante antes de grabar videos planetarios."
+  }
 }

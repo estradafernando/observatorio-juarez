@@ -28,3 +28,9 @@ La tarea de ChatGPT «Weekend Stargazing Guide» es independiente de GitHub Page
 ## Tecnología
 
 HTML, CSS, JavaScript sin dependencias y archivos JSON estáticos. No requiere servidor ni base de datos.
+
+## Coordenadas astronómicas
+
+Las guías detalladas muestran acimut y altura por objetivo, calculados aproximadamente para Ciudad Juárez (31.6904° N, 106.4245° O) y una hora local específica mediante Swiss Ephemeris. El acimut usa norte=0°, este=90°, sur=180° y oeste=270°. La altura se mide desde el horizonte ideal. Estas coordenadas no sustituyen el ajuste de una montura con planetario local.
+
+Los reportes incluyen meteorología histórica pronosticada, recomendaciones de captura con SV305 e iPhone 16, regiones lunares y un programa horario. Nuevas guías deben incorporar los campos `posicion`, `condiciones`, `equipo` y `posiciones` siguiendo los ejemplos.

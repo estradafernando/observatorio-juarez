@@ -5,7 +5,21 @@
   "resumen": "La Luna gibosa menguante favorece fotografía lunar y planetaria, pero perjudica objetos tenues de cielo profundo.",
   "luna": {
     "iluminacion": "~84 %",
-    "salida": "20:26"
+    "salida": "20:26",
+    "caracteristicas": [
+      {
+        "nombre": "Langrenus",
+        "detalle": "Paredes escalonadas y relieve central; confirmar sombras favorables."
+      },
+      {
+        "nombre": "Mare Crisium",
+        "detalle": "Bordes de la cuenca y contraste de albedo."
+      },
+      {
+        "nombre": "Petavius",
+        "detalle": "Pico central y posibles fracturas visibles con buena estabilidad."
+      }
+    ]
   },
   "meteorologia": "El reporte original estimó cielo mayormente despejado desde las 21:00, con nubosidad de 0–3 %. Se trata de un pronóstico histórico no verificado posteriormente.",
   "objetivos": [
@@ -13,25 +27,57 @@
       "nombre": "Saturno",
       "horario": "20:00–22:00",
       "descripcion": "Observación de los anillos y, si las condiciones lo permiten, Titán. Dirección aproximada: sur a suroeste.",
-      "fotografia": "SV305: exposición de 15–40 ms, ganancia media-alta, video SER de 120–180 s y apilamiento del mejor 20–30 %."
+      "fotografia": "SV305: exposición de 15–40 ms, ganancia media-alta, video SER de 120–180 s y apilamiento del mejor 20–30 %.",
+      "posicion": {
+        "hora": "20:00",
+        "acimut": 174,
+        "altura": 59,
+        "direccion": "Sur"
+      },
+      "tipo": "Planetaria",
+      "tecnica": "Enfoca con cuidado, toma varios videos cortos y compara resultados; las lunas débiles requieren exposición más larga que el disco."
     },
     {
       "nombre": "Luna gibosa menguante",
       "horario": "22:30–01:30",
       "descripcion": "Explorar el terminador y buscar Langrenus, Mare Crisium y Petavius; el relieve visible dependerá de la iluminación real.",
-      "fotografia": "SV305: 1–5 ms, ganancia baja, histograma cerca de 65–75 % y 1,000–2,000 fotogramas."
+      "fotografia": "SV305: 1–5 ms, ganancia baja, histograma cerca de 65–75 % y 1,000–2,000 fotogramas.",
+      "posicion": {
+        "hora": "22:30",
+        "acimut": 76,
+        "altura": 24,
+        "direccion": "Este-noreste"
+      },
+      "tipo": "Lunar",
+      "tecnica": "Enfoca sobre el terminador, evita zonas sobreexpuestas y apila los mejores cuadros en AutoStakkert o software similar."
     },
     {
       "nombre": "Júpiter y sus lunas",
       "horario": "03:30–05:15 del sábado",
       "descripcion": "Intentar distinguir bandas ecuatoriales y satélites galileanos.",
-      "fotografia": "SV305: 5–15 ms, ganancia media y videos de 60–90 s para evitar rotación apreciable."
+      "fotografia": "SV305: 5–15 ms, ganancia media y videos de 60–90 s para evitar rotación apreciable.",
+      "posicion": {
+        "hora": "04:30 (sábado)",
+        "acimut": 138,
+        "altura": 67,
+        "direccion": "Sureste"
+      },
+      "tipo": "Planetaria",
+      "tecnica": "Usa vídeos breves con exposición ajustada al histograma; apila cuadros y afina suavemente en posprocesado."
     },
     {
       "nombre": "Pléyades (M45)",
       "horario": "18:45–20:15",
       "descripcion": "Aprovechar la ventana de oscuridad anterior a la salida lunar.",
-      "fotografia": "iPhone 16: trípode, cámara principal 1x, modo Noche hasta 30 s si está disponible."
+      "fotografia": "iPhone 16: trípode, cámara principal 1x, modo Noche hasta 30 s si está disponible.",
+      "posicion": {
+        "hora": "19:00",
+        "acimut": 80,
+        "altura": 32,
+        "direccion": "Este"
+      },
+      "tipo": "Cielo profundo",
+      "tecnica": "La Luna brillante reduce el contraste: usa el intervalo anterior a su salida, toma varias exposiciones y apílalas. La SV305 ofrece campo muy estrecho para encuadrar el cúmulo completo."
     }
   ],
   "programa": [
@@ -56,5 +102,29 @@
       "actividad": "Júpiter y Marte antes del amanecer"
     }
   ],
-  "advertencia": "Contenido histórico adaptado del reporte del 27 de noviembre de 2026. Los horarios, alturas, nubosidad y efemérides no se han recalculado para esta publicación."
+  "advertencia": "Contenido histórico adaptado del reporte del 27 de noviembre de 2026. Los horarios, alturas, nubosidad y efemérides no se han recalculado para esta publicación. Posiciones calculadas para una hora puntual, no para todo el intervalo. Los datos meteorológicos son pronósticos históricos.",
+  "posiciones": {
+    "lugar": "Ciudad Juárez, Chihuahua, México",
+    "latitud": 31.6904,
+    "longitud": -106.4245,
+    "zona_horaria": "America/Ciudad_Juarez",
+    "metodo": "Coordenadas horizontales aproximadas calculadas con Swiss Ephemeris; acimut desde norte en sentido horario, altura geométrica sobre horizonte ideal. Pléyades: coordenadas ecuatoriales aproximadas del centro del cúmulo. Pueden diferir por relieve, refracción atmosférica, ubicación exacta y segundos de cálculo.",
+    "fuentes": [
+      "https://www.astro.com/swisseph/swephprg.htm",
+      "https://www.timeanddate.com/astronomy/horizontal-coordinate-system.html"
+    ]
+  },
+  "equipo": [
+    "Telescopio Celestron 114 EQ",
+    "Montura EXOS Nano (si está motorizada, el seguimiento permitirá exposiciones más largas)",
+    "Cámara SV305",
+    "iPhone 16 y trípode para campos amplios"
+  ],
+  "condiciones": {
+    "ventana": "18:30–20:20 para cielo profundo con menos luz lunar; después de las 21:00, planetaria y Luna.",
+    "luz_lunar": "Luna gibosa menguante muy luminosa; para cielo profundo usa el periodo anterior a su salida.",
+    "nubosidad": "Pronóstico original: mejora hacia las 21:00; estimación de 0–3 % de cobertura después de esa hora. No es observación real.",
+    "temperatura": "Estimación original de 3 a 14 °C durante la noche (puede variar según la fuente).",
+    "seeing": "Sin pronóstico fiable de seeing verificado; evaluar la turbulencia con una estrella brillante antes de grabar videos planetarios."
+  }
 }

@@ -3,7 +3,7 @@
     "fecha": "2026-11-27",
     "fecha_larga": "Viernes 27 de noviembre de 2026",
     "titulo": "Saturno, Luna y Júpiter",
-    "resumen": "Guía inicial basada en el reporte preparado el 27 de noviembre. Horarios y pronósticos orientativos.",
+    "resumen": "La Luna gibosa menguante favorece fotografía lunar y planetaria, pero perjudica objetos tenues de cielo profundo.",
     "luna": {
       "iluminacion": "~84 %",
       "salida": "20:26"
@@ -16,10 +16,10 @@
         "nombre": "Luna gibosa menguante"
       },
       {
-        "nombre": "Júpiter"
+        "nombre": "Júpiter y sus lunas"
       },
       {
-        "nombre": "Pléyades"
+        "nombre": "Pléyades (M45)"
       }
     ]
   },
@@ -27,7 +27,7 @@
     "fecha": "2026-11-28",
     "fecha_larga": "Sábado 28 de noviembre de 2026",
     "titulo": "Saturno, Pléyades y Luna",
-    "resumen": "Segunda guía inicial: mejor ventana sin Luna al anochecer, según el reporte original.",
+    "resumen": "Se pronosticó mejor visibilidad al anochecer por salida lunar más tardía y cielo mayormente despejado desde las 20:00.",
     "luna": {
       "iluminacion": "~74–77 %",
       "salida": "21:38"
@@ -37,13 +37,16 @@
         "nombre": "Saturno y sus satélites"
       },
       {
-        "nombre": "Pléyades"
+        "nombre": "Pléyades (M45)"
       },
       {
-        "nombre": "Luna"
+        "nombre": "Luna gibosa menguante"
       },
       {
-        "nombre": "Venus al amanecer"
+        "nombre": "Júpiter y Marte"
+      },
+      {
+        "nombre": "Venus"
       }
     ]
   }
