@@ -42,3 +42,6 @@ Cada objetivo de las guías incluye una sección con ajustes iniciales de la Cá
 ## Dos equipos para cada toma
 
 Todas las observaciones muestran dos paneles: SV305 (exposición, ganancia, formato, montaje y procesamiento) e iPhone 18 Pro (cámara nativa, app manual y accesorios). Si una toma no es viable con la óptica propuesta, se muestra **N/A** y el motivo. El cúmulo M45 completo en una sola toma de SV305 y Celestron 114 figura como N/A, pero se indican posibles capturas parciales.
+
+## Fotografías por sesión
+Cada guía incluye una galería y el enlace **Subir fotografías en GitHub**. El enlace abre el cargador oficial de GitHub para la carpeta `fotos/AAAA/MM/DD/` de la sesión. GitHub realiza la autenticación. El sitio no almacena tokens. Las imágenes JPG, JPEG, PNG, WebP o GIF aparecen en la galería luego de hacer commit en main. Las fotos son públicas. Quita datos GPS y comprime imágenes grandes. Para fechas nuevas debe crearse primero la carpeta (por ejemplo con `.gitkeep`) antes de usar el enlace.
