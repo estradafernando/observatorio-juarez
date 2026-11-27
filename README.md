@@ -54,3 +54,7 @@ Desde la página principal se abre `objetos.html` y luego `objeto.html?objeto=lu
 Para clasificar fotografías, súbelas a `fotos/AAAA/MM/DD/` con el nombre `objeto__descripcion.jpg` (dos guiones bajos). Identificadores reconocidos: `luna`, `saturno`, `jupiter`, `marte`, `venus`, `pleyades`, `orion`, `via-lactea`, `otros`. Por ejemplo `saturno__anillos-01.jpg` o `pleyades__m45.jpg`. Archivos sin prefijo se mostrarán en «Sin clasificar»; los prefijos desconocidos, en «Otros».
 
 La lectura pública está sujeta a límites de la API de GitHub. El sitio no introduce imágenes de muestra; las categorías permanecen vacías hasta que se suban fotografías reales.
+
+## Fondo lunar
+
+El fondo global utiliza una versión optimizada y reducida de la fotografía lunar aportada por el propietario (`assets/luna-fondo.jpg`). Se coloca en CSS sobre todas las páginas con una superposición oscura y paneles semitransparentes para mantener contraste. La imagen original no se ha incorporado íntegra debido a las necesidades de optimización; el fondo conserva el encuadre y la composición de la foto entregada.
