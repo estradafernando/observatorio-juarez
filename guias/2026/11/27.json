@@ -69,7 +69,7 @@
       "nombre": "Pléyades (M45)",
       "horario": "18:45–20:15",
       "descripcion": "Aprovechar la ventana de oscuridad anterior a la salida lunar.",
-      "fotografia": "iPhone 16: trípode, cámara principal 1x, modo Noche hasta 30 s si está disponible.",
+      "fotografia": "iPhone 18 Pro: trípode, cámara principal 1x, modo Noche hasta 30 s si está disponible.",
       "posicion": {
         "hora": "19:00",
         "acimut": 80,
@@ -118,7 +118,7 @@
     "Telescopio Celestron 114 EQ",
     "Montura EXOS Nano (si está motorizada, el seguimiento permitirá exposiciones más largas)",
     "Cámara SV305",
-    "iPhone 16 y trípode para campos amplios"
+    "iPhone 18 Pro y trípode para campos amplios"
   ],
   "condiciones": {
     "ventana": "18:30–20:20 para cielo profundo con menos luz lunar; después de las 21:00, planetaria y Luna.",
