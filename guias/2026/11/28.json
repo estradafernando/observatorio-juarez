@@ -35,7 +35,13 @@
         "direccion": "Sur"
       },
       "tipo": "Planetaria",
-      "tecnica": "Enfoca con cuidado, toma varios videos cortos y compara resultados; las lunas débiles requieren exposición más larga que el disco."
+      "tecnica": "Enfoca con cuidado, toma varios videos cortos y compara resultados; las lunas débiles requieren exposición más larga que el disco.",
+      "iphone": {
+        "objetivo": "Planeta brillante mediante adaptador al ocular",
+        "nativa": "Usa adaptador rígido al ocular y trípode/montura estable; graba video con 4K/30 fps o 1080p/60 fps si los permite el equipo, elige la cámara apropiada sin zoom digital innecesario y bloquea enfoque y exposición (AE/AF) sobre el planeta. Baja exposición hasta distinguir el disco; no uses modo Noche para video planetario.",
+        "manual": "App de video con controles manuales: 1/60–1/250 s, ISO 25–200, enfoque bloqueado, balance de blancos fijo 4500–5500 K, 30–60 fps según iluminación. Para Venus y Júpiter brillantes usa velocidades mayores; para Saturno podría requerirse más ISO o velocidad menor.",
+        "nota": "Para detalles de bandas y anillos, prioriza la SV305: el iPhone sirve como alternativa para fotografía afocal o paisajes con planetas."
+      }
     },
     {
       "nombre": "Pléyades (M45)",
@@ -49,7 +55,13 @@
         "direccion": "Este"
       },
       "tipo": "Cielo profundo",
-      "tecnica": "La Luna brillante reduce el contraste: usa el intervalo anterior a su salida, toma varias exposiciones y apílalas. La SV305 ofrece campo muy estrecho para encuadrar el cúmulo completo."
+      "tecnica": "La Luna brillante reduce el contraste: usa el intervalo anterior a su salida, toma varias exposiciones y apílalas. La SV305 ofrece campo muy estrecho para encuadrar el cúmulo completo.",
+      "iphone": {
+        "objetivo": "Campo amplio de estrellas y constelaciones",
+        "nativa": "Cámara principal 1×; trípode estable; flash desactivado; modo Noche activado y tiempo más largo que permita la app (hasta 30 s si aparece esa opción); temporizador 3 s; ProRAW si está disponible. Enfoque sobre una estrella brillante y no uses zoom digital.",
+        "manual": "Si usas una app con controles manuales: enfoque a infinito comprobado visualmente, ISO 800–1600, exposición 5–10 s sobre trípode fijo, balance de blancos 3800–4500 K y RAW/DNG cuando la aplicación lo permita. Si ves trazos estelares, reduce a 2–5 s.",
+        "nota": "La nebulosidad azul de M45 suele requerir seguimiento y apilamiento; no esperes capturarla fácilmente en una sola foto."
+      }
     },
     {
       "nombre": "Luna gibosa menguante",
@@ -63,7 +75,13 @@
         "direccion": "Este"
       },
       "tipo": "Lunar",
-      "tecnica": "Enfoca sobre el terminador, evita zonas sobreexpuestas y apila los mejores cuadros en AutoStakkert o software similar."
+      "tecnica": "Enfoca sobre el terminador, evita zonas sobreexpuestas y apila los mejores cuadros en AutoStakkert o software similar.",
+      "iphone": {
+        "objetivo": "Luna con detalle sin quemar zonas brillantes",
+        "nativa": "Modo Foto, desactiva el modo Noche cuando sobreexponga, toca la Luna y baja manualmente el control de exposición hasta conservar textura. Usa trípode, temporizador de 3 s, ProRAW si está disponible y evita el zoom digital excesivo.",
+        "manual": "App manual: ISO 25–100, exposición inicial 1/250–1/1000 s para Luna brillante, enfoque manual a infinito ajustado con vista ampliada, balance de blancos 4500–5500 K. Ajusta según histograma; con adaptador al ocular pueden cambiar los valores.",
+        "nota": "El teléfono a pulso o con mucho zoom no sustituye la cámara SV305 para cráteres pequeños."
+      }
     },
     {
       "nombre": "Júpiter y Marte",
@@ -77,7 +95,13 @@
         "direccion": "Sureste"
       },
       "tipo": "Planetaria",
-      "tecnica": "Usa vídeos breves con exposición ajustada al histograma; apila cuadros y afina suavemente en posprocesado."
+      "tecnica": "Usa vídeos breves con exposición ajustada al histograma; apila cuadros y afina suavemente en posprocesado.",
+      "iphone": {
+        "objetivo": "Planeta brillante mediante adaptador al ocular",
+        "nativa": "Usa adaptador rígido al ocular y trípode/montura estable; graba video con 4K/30 fps o 1080p/60 fps si los permite el equipo, elige la cámara apropiada sin zoom digital innecesario y bloquea enfoque y exposición (AE/AF) sobre el planeta. Baja exposición hasta distinguir el disco; no uses modo Noche para video planetario.",
+        "manual": "App de video con controles manuales: 1/60–1/250 s, ISO 25–200, enfoque bloqueado, balance de blancos fijo 4500–5500 K, 30–60 fps según iluminación. Para Venus y Júpiter brillantes usa velocidades mayores; para Saturno podría requerirse más ISO o velocidad menor.",
+        "nota": "Para detalles de bandas y anillos, prioriza la SV305: el iPhone sirve como alternativa para fotografía afocal o paisajes con planetas."
+      }
     },
     {
       "nombre": "Venus",
@@ -91,7 +115,13 @@
         "direccion": "Este-sureste"
       },
       "tipo": "Planetaria",
-      "tecnica": "Evita saturar el disco, comprueba el enfoque y nunca apuntes el telescopio cerca del Sol sin protección certificada."
+      "tecnica": "Evita saturar el disco, comprueba el enfoque y nunca apuntes el telescopio cerca del Sol sin protección certificada.",
+      "iphone": {
+        "objetivo": "Planeta brillante mediante adaptador al ocular",
+        "nativa": "Usa adaptador rígido al ocular y trípode/montura estable; graba video con 4K/30 fps o 1080p/60 fps si los permite el equipo, elige la cámara apropiada sin zoom digital innecesario y bloquea enfoque y exposición (AE/AF) sobre el planeta. Baja exposición hasta distinguir el disco; no uses modo Noche para video planetario.",
+        "manual": "App de video con controles manuales: 1/60–1/250 s, ISO 25–200, enfoque bloqueado, balance de blancos fijo 4500–5500 K, 30–60 fps según iluminación. Para Venus y Júpiter brillantes usa velocidades mayores; para Saturno podría requerirse más ISO o velocidad menor.",
+        "nota": "Para detalles de bandas y anillos, prioriza la SV305: el iPhone sirve como alternativa para fotografía afocal o paisajes con planetas."
+      }
     }
   ],
   "programa": [
@@ -144,5 +174,15 @@
     "nubosidad": "Pronóstico original: nubosidad intermitente al anochecer y cielo mayormente despejado desde las 20:00. Porcentaje horario exacto no verificado.",
     "temperatura": "Pronóstico del reporte original: 19 °C a las 20:00, 14 °C a medianoche y 9 °C alrededor de las 05:00.",
     "seeing": "Sin pronóstico fiable de seeing verificado; evaluar la turbulencia con una estrella brillante antes de grabar videos planetarios."
+  },
+  "iphone_general": {
+    "modelo": "iPhone 18 Pro",
+    "preparacion": "Limpia la lente, retira accesorios que puedan producir reflejos, activa No molestar, desactiva flash y Live Photo cuando estorben, usa trípode y temporizador. Para astrofotografía de cielo nocturno evita iluminación artificial directa.",
+    "compatibilidad": "Las opciones exactas de resolución, ProRAW, velocidades de video y exposición máxima pueden variar según la cámara elegida, la versión de iOS, la escena y la app instalada. La Cámara nativa no ofrece control manual directo e independiente de ISO y obturación; para ello usa una aplicación compatible.",
+    "fuentes": [
+      "https://support.apple.com/es-mx/102519",
+      "https://support.apple.com/es-mx/guide/iphone/-iphae1e882a3/ios",
+      "https://support.apple.com/es-mx/guide/iphone/-iph3dc593597/ios"
+    ]
   }
 }

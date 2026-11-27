@@ -34,3 +34,7 @@ HTML, CSS, JavaScript sin dependencias y archivos JSON estáticos. No requiere s
 Las guías detalladas muestran acimut y altura por objetivo, calculados aproximadamente para Ciudad Juárez (31.6904° N, 106.4245° O) y una hora local específica mediante Swiss Ephemeris. El acimut usa norte=0°, este=90°, sur=180° y oeste=270°. La altura se mide desde el horizonte ideal. Estas coordenadas no sustituyen el ajuste de una montura con planetario local.
 
 Los reportes incluyen meteorología histórica pronosticada, recomendaciones de captura con SV305 e iPhone 16, regiones lunares y un programa horario. Nuevas guías deben incorporar los campos `posicion`, `condiciones`, `equipo` y `posiciones` siguiendo los ejemplos.
+
+## Ajustes para iPhone 18 Pro
+
+Cada objetivo de las guías incluye una sección con ajustes iniciales de la Cámara nativa y, separadamente, parámetros orientativos para apps con control manual (ISO, obturación, enfoque y balance de blancos). No todas las opciones de la app nativa son controles manuales directos. Los ajustes dependen de la luz, el objetivo y la forma de acoplar el teléfono al telescopio.
