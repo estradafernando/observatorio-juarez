@@ -1,0 +1,60 @@
+{
+  "fecha": "2026-11-27",
+  "fecha_larga": "Viernes 27 de noviembre de 2026",
+  "titulo": "Saturno, Luna y Júpiter",
+  "resumen": "La Luna gibosa menguante favorece fotografía lunar y planetaria, pero perjudica objetos tenues de cielo profundo.",
+  "luna": {
+    "iluminacion": "~84 %",
+    "salida": "20:26"
+  },
+  "meteorologia": "El reporte original estimó cielo mayormente despejado desde las 21:00, con nubosidad de 0–3 %. Se trata de un pronóstico histórico no verificado posteriormente.",
+  "objetivos": [
+    {
+      "nombre": "Saturno",
+      "horario": "20:00–22:00",
+      "descripcion": "Observación de los anillos y, si las condiciones lo permiten, Titán. Dirección aproximada: sur a suroeste.",
+      "fotografia": "SV305: exposición de 15–40 ms, ganancia media-alta, video SER de 120–180 s y apilamiento del mejor 20–30 %."
+    },
+    {
+      "nombre": "Luna gibosa menguante",
+      "horario": "22:30–01:30",
+      "descripcion": "Explorar el terminador y buscar Langrenus, Mare Crisium y Petavius; el relieve visible dependerá de la iluminación real.",
+      "fotografia": "SV305: 1–5 ms, ganancia baja, histograma cerca de 65–75 % y 1,000–2,000 fotogramas."
+    },
+    {
+      "nombre": "Júpiter y sus lunas",
+      "horario": "03:30–05:15 del sábado",
+      "descripcion": "Intentar distinguir bandas ecuatoriales y satélites galileanos.",
+      "fotografia": "SV305: 5–15 ms, ganancia media y videos de 60–90 s para evitar rotación apreciable."
+    },
+    {
+      "nombre": "Pléyades (M45)",
+      "horario": "18:45–20:15",
+      "descripcion": "Aprovechar la ventana de oscuridad anterior a la salida lunar.",
+      "fotografia": "iPhone 16: trípode, cámara principal 1x, modo Noche hasta 30 s si está disponible."
+    }
+  ],
+  "programa": [
+    {
+      "hora": "18:30",
+      "actividad": "Alinear y aclimatar el telescopio"
+    },
+    {
+      "hora": "19:00",
+      "actividad": "Fotografiar las Pléyades"
+    },
+    {
+      "hora": "20:00",
+      "actividad": "Capturar Saturno"
+    },
+    {
+      "hora": "22:30",
+      "actividad": "Fotografía de la Luna"
+    },
+    {
+      "hora": "04:30",
+      "actividad": "Júpiter y Marte antes del amanecer"
+    }
+  ],
+  "advertencia": "Contenido histórico adaptado del reporte del 27 de noviembre de 2026. Los horarios, alturas, nubosidad y efemérides no se han recalculado para esta publicación."
+}

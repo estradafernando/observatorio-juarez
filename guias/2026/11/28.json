@@ -1,0 +1,70 @@
+{
+  "fecha": "2026-11-28",
+  "fecha_larga": "Sábado 28 de noviembre de 2026",
+  "titulo": "Saturno, Pléyades y Luna",
+  "resumen": "Se pronosticó mejor visibilidad al anochecer por salida lunar más tardía y cielo mayormente despejado desde las 20:00.",
+  "luna": {
+    "iluminacion": "~74–77 %",
+    "salida": "21:38"
+  },
+  "meteorologia": "Pronóstico original: nubes intermitentes al anochecer, mayormente despejado de 20:00 a la madrugada, probabilidad nocturna de lluvia 0 %. Temperaturas aproximadas entre 19 °C a las 20:00 y 9 °C hacia las 05:00. Pronóstico orientativo.",
+  "objetivos": [
+    {
+      "nombre": "Saturno y sus satélites",
+      "horario": "20:00–21:00",
+      "descripcion": "Anillos y búsqueda de Titán y Jápeto. La detección de Jápeto con 114 mm es exigente.",
+      "fotografia": "SV305: 15–40 ms para Saturno; para satélites débiles probar 0.5–2 s y ganancia alta."
+    },
+    {
+      "nombre": "Pléyades (M45)",
+      "horario": "20:30–21:30",
+      "descripcion": "Cúmulo de estrellas hacia el este, aprovechando la ventana sin Luna.",
+      "fotografia": "Trípode e iPhone 16 para el cúmulo completo; con SV305 realizar tomas de 2–10 s si el seguimiento lo permite."
+    },
+    {
+      "nombre": "Luna gibosa menguante",
+      "horario": "23:30–02:00",
+      "descripcion": "Explorar Theophilus, Posidonius y Mare Serenitatis; la posición exacta del terminador condiciona las sombras.",
+      "fotografia": "SV305: 1–5 ms, ganancia baja y video de unos 2,000 fotogramas."
+    },
+    {
+      "nombre": "Júpiter y Marte",
+      "horario": "04:30–05:15 del domingo",
+      "descripcion": "Observación planetaria de madrugada.",
+      "fotografia": "Júpiter con SV305: 5–15 ms y capturas de hasta 90 s."
+    },
+    {
+      "nombre": "Venus",
+      "horario": "05:15–06:15 del domingo",
+      "descripcion": "Observar su fase cerca de la fecha indicada de máximo brillo.",
+      "fotografia": "SV305: 1–5 ms y baja ganancia; ajustar para no saturar el disco."
+    }
+  ],
+  "programa": [
+    {
+      "hora": "19:30",
+      "actividad": "Preparar y alinear el equipo"
+    },
+    {
+      "hora": "20:00",
+      "actividad": "Saturno y satélites"
+    },
+    {
+      "hora": "20:30",
+      "actividad": "Pléyades antes de la Luna"
+    },
+    {
+      "hora": "23:30",
+      "actividad": "Fotografía lunar"
+    },
+    {
+      "hora": "04:30",
+      "actividad": "Júpiter y Marte"
+    },
+    {
+      "hora": "05:30",
+      "actividad": "Venus al amanecer"
+    }
+  ],
+  "advertencia": "Adaptado del reporte original para el sábado 28 de noviembre de 2026; los datos fueron pronósticos y algunas efemérides no se han verificado de nuevo. No se presentan como observaciones medidas."
+}

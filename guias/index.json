@@ -1,0 +1,50 @@
+[
+  {
+    "fecha": "2026-11-27",
+    "fecha_larga": "Viernes 27 de noviembre de 2026",
+    "titulo": "Saturno, Luna y Júpiter",
+    "resumen": "Guía inicial basada en el reporte preparado el 27 de noviembre. Horarios y pronósticos orientativos.",
+    "luna": {
+      "iluminacion": "~84 %",
+      "salida": "20:26"
+    },
+    "objetivos": [
+      {
+        "nombre": "Saturno"
+      },
+      {
+        "nombre": "Luna gibosa menguante"
+      },
+      {
+        "nombre": "Júpiter"
+      },
+      {
+        "nombre": "Pléyades"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-11-28",
+    "fecha_larga": "Sábado 28 de noviembre de 2026",
+    "titulo": "Saturno, Pléyades y Luna",
+    "resumen": "Segunda guía inicial: mejor ventana sin Luna al anochecer, según el reporte original.",
+    "luna": {
+      "iluminacion": "~74–77 %",
+      "salida": "21:38"
+    },
+    "objetivos": [
+      {
+        "nombre": "Saturno y sus satélites"
+      },
+      {
+        "nombre": "Pléyades"
+      },
+      {
+        "nombre": "Luna"
+      },
+      {
+        "nombre": "Venus al amanecer"
+      }
+    ]
+  }
+]
