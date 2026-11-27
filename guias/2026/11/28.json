@@ -41,7 +41,7 @@
       "nombre": "Pléyades (M45)",
       "horario": "20:30–21:30",
       "descripcion": "Cúmulo de estrellas hacia el este, aprovechando la ventana sin Luna.",
-      "fotografia": "Trípode e iPhone 16 para el cúmulo completo; con SV305 realizar tomas de 2–10 s si el seguimiento lo permite.",
+      "fotografia": "Trípode e iPhone 18 Pro para el cúmulo completo; con SV305 realizar tomas de 2–10 s si el seguimiento lo permite.",
       "posicion": {
         "hora": "20:30",
         "acimut": 90,
@@ -136,7 +136,7 @@
     "Telescopio Celestron 114 EQ",
     "Montura EXOS Nano (si está motorizada, el seguimiento permitirá exposiciones más largas)",
     "Cámara SV305",
-    "iPhone 16 y trípode para campos amplios"
+    "iPhone 18 Pro y trípode para campos amplios"
   ],
   "condiciones": {
     "ventana": "18:30–21:30 para cielo profundo antes de la salida de la Luna; de 20:00 en adelante mejora la nubosidad prevista.",
