@@ -74,7 +74,7 @@ body::before{
     url("../assets/luna-original.jpeg"),
     url("../assets/luna-fondo.jpg");
   background-repeat:no-repeat,no-repeat;
-  background-size:min(85vw, 416px) auto,min(70vw, 180px) auto;
+  background-size:min(170vw, 832px) auto,min(140vw, 360px) auto;
   background-position:center 22vh,center 22vh;
   background-color:#05070b;
   opacity:1;
@@ -84,6 +84,6 @@ body::before{
 @media(max-width:680px){
  body::before{
   background-position:center 20vh,center 20vh;
-  background-size:min(90vw, 416px) auto,min(75vw, 180px) auto;
+  background-size:min(180vw, 832px) auto,min(150vw, 360px) auto;
  }
 }
