@@ -67,3 +67,23 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 .panel{background:linear-gradient(145deg,rgba(20,29,47,.88),rgba(14,22,37,.91));backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px)}
 .object-card,.equipment-settings,.stat,.condition,.target,.lunar-card,.gallery-empty{backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
 @media(max-width:680px){body::before{background-position:center,center 45%;background-size:cover,90% auto;background-color:#080d17}}
+
+/* Fotografía lunar nítida: no escalar un archivo pequeño hasta cubrir toda la pantalla. */
+body::before{
+  background-image:
+    url("../assets/luna-original.jpeg"),
+    url("../assets/luna-fondo.jpg");
+  background-repeat:no-repeat,no-repeat;
+  background-size:min(85vw, 416px) auto,min(70vw, 180px) auto;
+  background-position:center 22vh,center 22vh;
+  background-color:#05070b;
+  opacity:1;
+  filter:none;
+}
+.panel{background:linear-gradient(145deg,rgba(12,19,33,.93),rgba(10,17,29,.94))}
+@media(max-width:680px){
+ body::before{
+  background-position:center 20vh,center 20vh;
+  background-size:min(90vw, 416px) auto,min(75vw, 180px) auto;
+ }
+}
