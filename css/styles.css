@@ -87,3 +87,21 @@ body::before{
   background-size:min(180vw, 832px) auto,min(150vw, 360px) auto;
  }
 }
+
+/* Fondo lunar ampliado y de mayor definición. Se mantiene respaldo de imágenes previas. */
+body::before{
+ background-image:url("../assets/luna-nitida-3x.jpg"),url("../assets/luna-original.jpeg"),url("../assets/luna-fondo.jpg");
+ background-size:min(145vw, 1248px) auto,min(145vw, 1248px) auto,min(145vw, 1248px) auto;
+ background-position:center 16vh,center 16vh,center 16vh;
+ background-repeat:no-repeat;
+ background-color:#030508;
+ opacity:1;
+ filter:none;
+}
+.panel{background:linear-gradient(145deg,rgba(11,18,31,.88),rgba(10,17,28,.91))}
+@media(max-width:680px){
+ body::before{
+  background-size:165vw auto,165vw auto,165vw auto;
+  background-position:center 21vh,center 21vh,center 21vh;
+ }
+}
