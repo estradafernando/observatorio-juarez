@@ -105,3 +105,18 @@ body::before{
   background-position:center 21vh,center 21vh,center 21vh;
  }
 }
+
+/* Fondo lunar: no inventar detalle ni ampliar la miniatura de 180px a tamaño de pantalla.
+   Hasta subir el original, renderizar a escala conservadora para evitar pixelación. */
+body::before{
+ background-image:url("../assets/luna-fondo.jpg");
+ background-position:center 18vh;
+ background-size:auto 300px;
+ background-repeat:no-repeat;
+ background-color:#05070b;
+ filter:none;
+ opacity:1;
+}
+@media(max-width:680px){
+ body::before{background-position:center 22vh;background-size:auto 250px}
+}
