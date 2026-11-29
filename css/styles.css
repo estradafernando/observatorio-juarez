@@ -188,7 +188,7 @@ body::after{content:none!important;display:none!important;background:none!import
    La imagen nueva tendrá prioridad al estar presente en /assets;
    la panorámica anterior permanece como respaldo mientras se sube. */
 body::before{
- background-image:url("../assets/observatorio-fondo-luna-50.webp"),url("../assets/observatorio-fondo-1200.webp");
+ background-image:url("../assets/observatorio-fondo-luna-50-q92.webp"),url("../assets/observatorio-fondo-1200.webp");
  background-position:center center,center center;
  background-size:cover,cover;
  background-repeat:no-repeat,no-repeat;
