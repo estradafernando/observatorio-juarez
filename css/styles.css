@@ -120,3 +120,29 @@ body::before{
 @media(max-width:680px){
  body::before{background-position:center 22vh;background-size:auto 250px}
 }
+
+/* Composición lunar con observador vectorial a la derecha. */
+body::before {
+ background-image: url("../assets/luna-fondo.jpg");
+ background-repeat: no-repeat;
+ background-position: 17% 23vh;
+ background-size: min(64vw, 480px) auto;
+ background-color: #03060d;
+}
+body::after {
+ content:"";
+ position:fixed;
+ right:0;
+ bottom:0;
+ width:min(58vw, 860px);
+ height:min(76vh, 720px);
+ pointer-events:none;
+ z-index:0;
+ opacity:.78;
+ background:url("../assets/observador-telescopio.svg") right bottom / contain no-repeat;
+}
+.top,.shell{position:relative;z-index:1}
+@media(max-width:700px){
+ body::before {background-size: min(90vw, 360px) auto;background-position: center 22vh}
+ body::after {width:75vw;height:46vh;opacity:.4}
+}

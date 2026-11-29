@@ -58,3 +58,7 @@ La lectura pública está sujeta a límites de la API de GitHub. El sitio no int
 ## Fondo lunar
 
 El fondo global utiliza una versión optimizada y reducida de la fotografía lunar aportada por el propietario (`assets/luna-fondo.jpg`). Se coloca en CSS sobre todas las páginas con una superposición oscura y paneles semitransparentes para mantener contraste. La imagen original no se ha incorporado íntegra debido a las necesidades de optimización; el fondo conserva el encuadre y la composición de la foto entregada.
+
+## Silueta y fondo lunar
+
+Se añadió `assets/observador-telescopio.svg`, una silueta vectorial de una persona con telescopio situada a la derecha del fondo. El CSS la adapta a pantallas pequeñas y conserva la legibilidad mediante paneles oscuros. La fotografía lunar de fondo actual sigue siendo `assets/luna-fondo.jpg` (miniatura de baja resolución). La composición panorámica generada con mayor resolución deberá cargarse como archivo binario a `assets/` antes de poder activarla en todas las páginas.

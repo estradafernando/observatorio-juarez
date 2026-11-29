@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="680" viewBox="0 0 900 680" role="img" aria-label="Silueta de una persona utilizando un telescopio">
+<defs><linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#07101d" stop-opacity=".0"/><stop offset="1" stop-color="#050911" stop-opacity=".95"/></linearGradient></defs>
+<path d="M0 658 Q130 617 260 638T530 627Q695 615 900 582L900 680H0Z" fill="#02050a"/>
+<g fill="#020409" stroke="#9cafcd" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<!-- telescope tube with front hood facing toward moon, upper-left -->
+<path d="M301 280 L430 328 L465 348 L433 397 L396 375 L267 331 Q253 319 266 297 Z" />
+<path d="M278 291 L319 303 L303 342 L261 327Z"/>
+<path d="M433 335 L488 374 L468 404 L419 373Z" stroke-width="2"/>
+<path d="M434 371 L416 408 L456 422 L482 382Z"/>
+<!-- mount and three telescope legs -->
+<circle cx="472" cy="415" r="18"/>
+<path d="M464 423 L431 597 L448 607 L495 445 Z"/>
+<path d="M480 423 L582 594 L564 606 L464 448 Z"/>
+<path d="M478 433 L501 608 L521 606 L497 425 Z"/>
+<path d="M422 471 H520 V482 H422Z"/>
+<!-- head and cap -->
+<path d="M603 347 Q582 362 589 398 Q580 423 601 446 Q638 473 668 441 Q682 416 664 379 Q648 346 603 347Z"/>
+<path d="M587 374 Q603 329 653 352 Q685 365 685 390 Q643 370 593 388Z"/>
+<path d="M577 389 Q612 371 658 386 Q626 397 588 397Z"/>
+<!-- human torso / shoulder / hood -->
+<path d="M659 430 Q715 418 761 471 Q797 518 835 621 L662 647 L594 584 Q567 523 591 482 Q615 450 659 430Z"/>
+<!-- arm leaning into ocular -->
+<path d="M618 482 Q582 474 550 445 L490 399 L472 417 L524 483 Q556 525 603 542Z"/>
+<!-- seated legs -->
+<path d="M600 562 Q549 550 506 593 L467 636 L613 652 L663 627Z"/>
+</g>
+<path d="M0 642 Q310 616 550 634 T900 614 L900 680H0Z" fill="#03060d"/>
+</svg>
