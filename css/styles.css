@@ -221,3 +221,22 @@ body::after{content:none!important;display:none!important}
 .astroshader-settings h4{color:#f6d99a!important;margin:0 0 14px!important}
 .astroshader-settings .settings-list{grid-template-columns:95px minmax(0,1fr)}
 .astroshader-settings p{line-height:1.65}
+
+/* Botones de navegación coherentes con el estilo oscuro del observatorio */
+.page-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0 0 26px}
+.page-action,.page-action:visited{
+ display:inline-flex;align-items:center;justify-content:center;gap:10px;
+ min-height:48px;padding:12px 20px;
+ color:#f4f7ff;text-decoration:none;font-size:15px;font-weight:700;line-height:1.25;
+ background:rgba(25,42,66,.94);border:1px solid #8ca7d3;border-radius:12px;
+ box-shadow:0 4px 16px rgba(0,0,0,.24);
+ -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+ transition:background .16s,border-color .16s,transform .16s;
+}
+.page-action:hover{background:#344e76;border-color:#e5c981;transform:translateY(-1px)}
+.page-action:focus-visible{outline:3px solid #f4c978;outline-offset:3px}
+.page-action span[aria-hidden]{font-size:20px;color:#ffd37e}
+@media(max-width:540px){
+ .page-actions{gap:9px}
+ .page-action{flex:1 1 100%;padding:13px 14px;min-height:48px}
+}
