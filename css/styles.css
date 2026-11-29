@@ -183,3 +183,16 @@ body::after{content:none!important;display:none!important;background:none!import
   background-size:cover;
  }
 }
+
+/* Composición aprobada: Luna al 50 % y observador a la derecha.
+   La imagen nueva tendrá prioridad al estar presente en /assets;
+   la panorámica anterior permanece como respaldo mientras se sube. */
+body::before{
+ background-image:url("../assets/observatorio-fondo-luna-50.webp"),url("../assets/observatorio-fondo-1200.webp");
+ background-position:center center,center center;
+ background-size:cover,cover;
+ background-repeat:no-repeat,no-repeat;
+ background-color:#03060d;
+}
+body::after{content:none!important;display:none!important}
+@media(max-width:700px){body::before{background-position:56% center,56% center}}
