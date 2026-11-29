@@ -1,28 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="680" viewBox="0 0 900 680" role="img" aria-label="Silueta de una persona utilizando un telescopio">
-<defs><linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#07101d" stop-opacity=".0"/><stop offset="1" stop-color="#050911" stop-opacity=".95"/></linearGradient></defs>
-<path d="M0 658 Q130 617 260 638T530 627Q695 615 900 582L900 680H0Z" fill="#02050a"/>
-<g fill="#020409" stroke="#9cafcd" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
-<!-- telescope tube with front hood facing toward moon, upper-left -->
-<path d="M301 280 L430 328 L465 348 L433 397 L396 375 L267 331 Q253 319 266 297 Z" />
-<path d="M278 291 L319 303 L303 342 L261 327Z"/>
-<path d="M433 335 L488 374 L468 404 L419 373Z" stroke-width="2"/>
-<path d="M434 371 L416 408 L456 422 L482 382Z"/>
-<!-- mount and three telescope legs -->
-<circle cx="472" cy="415" r="18"/>
-<path d="M464 423 L431 597 L448 607 L495 445 Z"/>
-<path d="M480 423 L582 594 L564 606 L464 448 Z"/>
-<path d="M478 433 L501 608 L521 606 L497 425 Z"/>
-<path d="M422 471 H520 V482 H422Z"/>
-<!-- head and cap -->
-<path d="M603 347 Q582 362 589 398 Q580 423 601 446 Q638 473 668 441 Q682 416 664 379 Q648 346 603 347Z"/>
-<path d="M587 374 Q603 329 653 352 Q685 365 685 390 Q643 370 593 388Z"/>
-<path d="M577 389 Q612 371 658 386 Q626 397 588 397Z"/>
-<!-- human torso / shoulder / hood -->
-<path d="M659 430 Q715 418 761 471 Q797 518 835 621 L662 647 L594 584 Q567 523 591 482 Q615 450 659 430Z"/>
-<!-- arm leaning into ocular -->
-<path d="M618 482 Q582 474 550 445 L490 399 L472 417 L524 483 Q556 525 603 542Z"/>
-<!-- seated legs -->
-<path d="M600 562 Q549 550 506 593 L467 636 L613 652 L663 627Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="680" viewBox="0 0 900 680" role="img" aria-label="Silueta oscura de observador junto a telescopio">
+<defs>
+<radialGradient id="glow"><stop stop-color="#5575a0" stop-opacity=".28"/><stop offset=".72" stop-color="#243e67" stop-opacity=".12"/><stop offset="1" stop-color="#14253e" stop-opacity="0"/></radialGradient>
+<linearGradient id="skyline" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#060c17"/><stop offset="1" stop-color="#020409"/></linearGradient>
+</defs>
+<ellipse cx="586" cy="416" rx="320" ry="290" fill="url(#glow)"/>
+<!-- Cerro y suelo -->
+<path d="M0 667Q150 613 284 634T506 625Q677 603 900 568V680H0Z" fill="#03060c"/>
+<!-- Estructura del telescopio, silueta sólida -->
+<g fill="#020407" stroke="#7990ab" stroke-opacity=".48" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round">
+<!-- Tubo principal apuntando a la luna de arriba izquierda -->
+<path d="M280 283Q273 284 268 296L261 317Q260 328 275 333L411 381Q421 383 425 375L447 345Q452 335 441 331Z"/>
+<path d="M270 279L308 293L293 345L256 333Q249 326 255 313L263 291Z"/>
+<path d="M417 338L461 354L441 399L402 381Z"/>
+<!-- Enfocador y ocular junto a la cara -->
+<path d="M439 368L480 390L468 413L427 390Z"/>
+<path d="M464 387L495 397L489 417L461 411Z"/>
+<!-- Cabezal ecuatorial y montura -->
+<path d="M432 383L453 412L480 414L494 452L458 468L435 431L406 405Z"/>
+<circle cx="460" cy="438" r="25"/>
+<!-- Tripode tres patas con silueta continua -->
+<path d="M451 453L424 628L443 631L478 470Z"/>
+<path d="M471 451L571 627L592 627L494 443Z"/>
+<path d="M466 463L478 636L497 633L489 457Z"/>
+<path d="M421 500H537V516H421Z"/>
+<!-- Observador, con gorra: cabeza -->
+<path d="M609 331Q582 342 581 375L577 399Q576 414 588 425L595 439Q610 459 639 445Q660 435 668 413L663 376Q649 342 609 331Z"/>
+<path d="M583 370Q592 329 631 329Q660 328 681 356L685 375Q653 364 627 370L589 388Z"/>
+<path d="M571 381Q610 363 668 374L674 382Q618 385 584 397Z"/>
+<!-- Nariz, barbilla con inclinacion al ocular -->
+<path d="M585 397L567 404L584 417L595 438L618 442L615 409Z"/>
+<!-- Cuerpo, espalda y chaqueta -->
+<path d="M629 432Q675 416 706 435Q745 451 768 486Q792 525 823 614L796 650L657 652L612 601Q587 571 589 529Q587 488 610 450Z"/>
+<!-- Brazos sujetando telescopio -->
+<path d="M628 473Q600 471 575 454L491 405L479 420L548 489Q586 528 619 539L655 529Z"/>
+<path d="M652 518Q625 493 583 487L544 466L529 487L567 528Q602 565 643 560Z"/>
+<!-- Piernas en una roca -->
+<path d="M611 564Q570 548 536 573L485 625Q479 642 504 646L641 652L688 626Z"/>
+<path d="M696 562Q744 568 766 609L783 637L733 653L645 612Z"/>
 </g>
-<path d="M0 642 Q310 616 550 634 T900 614 L900 680H0Z" fill="#03060d"/>
+<!-- Masas negras y contornos sutiles para evitar apariencia de dibujo de alambre -->
+<path d="M0 651Q170 615 350 633Q460 628 538 618Q695 620 900 591V680H0Z" fill="#020407" opacity=".93"/>
 </svg>
