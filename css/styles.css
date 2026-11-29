@@ -196,3 +196,22 @@ body::before{
 }
 body::after{content:none!important;display:none!important}
 @media(max-width:700px){body::before{background-position:56% center,56% center}}
+
+/* Legibilidad del encabezado sobre las zonas brillantes de la Luna */
+.shell > .intro{
+  position:relative;
+  isolation:isolate;
+  max-width:900px;
+  padding:24px 28px 28px;
+  border-radius:18px;
+  background:linear-gradient(90deg,rgba(4,10,22,.88) 0%,rgba(4,10,22,.72) 73%,rgba(4,10,22,.45) 100%);
+  -webkit-backdrop-filter:blur(3px);
+  backdrop-filter:blur(3px);
+}
+.shell > .intro h1{color:#fff7e8;text-shadow:0 2px 12px rgba(0,0,0,.82),0 1px 3px #000}
+.shell > .intro h1 em{color:#ffd37e;text-shadow:0 2px 10px rgba(0,0,0,.85)}
+.shell > .intro .eyebrow{color:#ffda91;text-shadow:0 1px 5px #000}
+.shell > .intro p{color:#f1f5ff;text-shadow:0 1px 6px rgba(0,0,0,.88);font-weight:500}
+@media(max-width:700px){
+ .shell > .intro{padding:18px 16px 20px;background:rgba(4,10,22,.83)}
+}
