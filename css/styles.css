@@ -161,3 +161,25 @@ body::after{
 @media(max-width:700px){
  body::after{width:70vw;height:38vh;right:0;opacity:.68}
 }
+
+/* Fondo definitivo: composición panorámica del usuario (Luna + observador).
+   Sustituye por completo la capa vectorial anterior.
+   El archivo se publica en assets/observatorio-fondo-1200.webp. */
+body::before{
+  background-image:url("../assets/observatorio-fondo-1200.webp");
+  background-position:center center;
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-attachment:scroll;
+  background-color:#03060d;
+  opacity:1;
+  filter:none;
+}
+body::after{content:none!important;display:none!important;background:none!important}
+.panel{background:linear-gradient(145deg,rgba(10,17,30,.87),rgba(7,14,25,.92))}
+@media(max-width:700px){
+ body::before{
+  background-position:58% center;
+  background-size:cover;
+ }
+}
