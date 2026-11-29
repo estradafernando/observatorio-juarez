@@ -49,5 +49,35 @@
         "nombre": "Venus"
       }
     ]
+  },
+  {
+    "fecha": "2026-11-29",
+    "fecha_larga": "Domingo 29 de noviembre de 2026",
+    "titulo": "Pléyades, Saturno, Orión y Luna",
+    "resumen": "Cielo previsto despejado a parcialmente despejado con posible viento fuerte. Buen intervalo sin luz lunar hasta las 22:46; Júpiter y Venus destacan en la madrugada del lunes.",
+    "luna": {
+      "iluminacion": "69.4 %",
+      "salida": "22:46"
+    },
+    "objetivos": [
+      {
+        "nombre": "Pléyades (M45)"
+      },
+      {
+        "nombre": "Saturno y Titán"
+      },
+      {
+        "nombre": "Nebulosa de Orión (M42)"
+      },
+      {
+        "nombre": "Luna gibosa menguante"
+      },
+      {
+        "nombre": "Júpiter y sus lunas galileanas"
+      },
+      {
+        "nombre": "Venus al amanecer"
+      }
+    ]
   }
 ]

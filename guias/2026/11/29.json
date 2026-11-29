@@ -1,0 +1,322 @@
+{
+  "fecha": "2026-11-29",
+  "fecha_larga": "Domingo 29 de noviembre de 2026",
+  "titulo": "Pléyades, Saturno, Orión y Luna",
+  "resumen": "Cielo previsto despejado a parcialmente despejado con posible viento fuerte. Buen intervalo sin luz lunar hasta las 22:46; Júpiter y Venus destacan en la madrugada del lunes.",
+  "luna": {
+    "iluminacion": "69.4 %",
+    "salida": "22:46",
+    "caracteristicas": [
+      {
+        "nombre": "Copernicus",
+        "detalle": "Revisar sombras próximas al terminador según iluminación real."
+      },
+      {
+        "nombre": "Oceanus Procellarum",
+        "detalle": "Mares y cráteres de la región occidental."
+      },
+      {
+        "nombre": "Mare Imbrium",
+        "detalle": "Llanura basáltica y detalles de sus bordes."
+      }
+    ]
+  },
+  "meteorologia": "Pronóstico consultado el 28/11: mayormente despejado o parcialmente despejado, aproximadamente 9–12 °C durante la noche. No se pudo verificar porcentaje horario exacto de nubes. Protección Civil de Chihuahua advierte rachas de viento que podrían superar 45 km/h en Juárez.",
+  "condiciones": {
+    "ventana": "18:27–22:46: mejor ventana de oscuridad sin Luna; después fotografía lunar y planetas del amanecer.",
+    "luz_lunar": "Gibosa menguante 69.4 %. Sale a las 22:46 por ENE (75°); el brillo complica objetos tenues después.",
+    "nubosidad": "Mayormente despejado o intervalos nubosos; porcentaje horario exacto no verificado.",
+    "temperatura": "Aproximadamente 9–12 °C durante la noche.",
+    "seeing": "No verificado. Rachas potenciales superiores a 45 km/h; proteger montura y evitar grandes aumentos con viento."
+  },
+  "posiciones": {
+    "lugar": "Ciudad Juárez, Chihuahua, México",
+    "latitud": 31.6904,
+    "longitud": -106.4245,
+    "zona_horaria": "America/Ciudad_Juarez",
+    "metodo": "Posiciones horizontales aproximadas calculadas con Swiss Ephemeris para el horario indicado, usando acimut desde norte verdadero en sentido horario. Pléyades y Orión: centros ecuatoriales aproximados. Pueden cambiar por refracción, horizonte y ubicación exacta.",
+    "fuentes": [
+      "https://www.astro.com/swisseph/swephprg.htm",
+      "https://www.timeanddate.com/moon/mexico/ciudad-juarez?month=11"
+    ]
+  },
+  "equipo": [
+    "Celestron 114 EQ",
+    "Cámara SV305",
+    "iPhone 18 Pro con funda; trípode y adaptador afocal al ocular cuando corresponda",
+    "AstroShader para iOS",
+    "OpenAstroTracker si está construido y alineado"
+  ],
+  "iphone_general": {
+    "modelo": "iPhone 18 Pro",
+    "preparacion": "Limpiar la lente, apagar flash, activar temporizador, controlar iluminación y usar trípode. Adaptador al ocular solo cuando se fotografíe mediante telescopio.",
+    "compatibilidad": "Los controles manuales de ISO, obturación, formato y cámara dependen de la aplicación y la versión de iOS. En Cámara nativa no todos son independientes.",
+    "astroshader": "En cada toma se incluyen exposición, ISO, tomas, foco y apilamiento; N/A si no es apropiado."
+  },
+  "objetivos": [
+    {
+      "nombre": "Pléyades (M45)",
+      "tipo": "Cielo profundo",
+      "horario": "19:30–21:30",
+      "descripcion": "Cúmulo abierto de Tauro. Fotografiar antes de la salida de la Luna; nebulosidad azul difícil desde la ciudad.",
+      "posicion": {
+        "hora": "20:00",
+        "acimut": 87,
+        "altura": 46,
+        "direccion": "Este"
+      },
+      "fotografia": "Cúmulo abierto de Tauro. Fotografiar antes de la salida de la Luna; nebulosidad azul difícil desde la ciudad.",
+      "tecnica": "Comprobar enfoque, cielo y viento antes de la sesión; los valores fotográficos son puntos de partida.",
+      "sv305": {
+        "estado": "N/A",
+        "motivo": "N/A para encuadrar M45 completo en una sola toma con el Celestron 114 y SV305 (campo demasiado estrecho). Se pueden capturar zonas parciales con 2–10 s de exposición y apilamiento."
+      },
+      "iphone": {
+        "estado": "Disponible",
+        "nativa": "Trípode, cámara principal 1×, flash apagado, temporizador 3 s y modo Noche máximo disponible.",
+        "manual": "ISO 800–1600, 5–10 s sin seguimiento o 10–20 s con seguimiento, enfoque manual a infinito y balance 3800–4500 K.",
+        "requisito": "Trípode; OpenAstroTracker opcional para seguimiento.",
+        "nota": "El cielo urbano dificulta captar nebulosidad tenue."
+      },
+      "astroshader": {
+        "estado": "Disponible",
+        "exposicion": "5–10 s sin seguimiento; 10–20 s con seguimiento",
+        "iso": "800–1600",
+        "tomas": "40–80",
+        "enfoque": "Manual sobre una estrella brillante",
+        "blancos": "3800–4500 K fijo",
+        "camara": "Principal 1×, trípode, temporizador 3 s",
+        "apilamiento": "Activado; evitar procesado agresivo",
+        "nota": "Ajustar dentro de los límites reales de AstroShader e iOS."
+      }
+    },
+    {
+      "nombre": "Saturno y Titán",
+      "tipo": "Planetaria",
+      "horario": "19:30–21:00",
+      "descripcion": "Anillos de Saturno y búsqueda de Titán; el viento podría dificultar los aumentos elevados.",
+      "posicion": {
+        "hora": "20:00",
+        "acimut": 178,
+        "altura": 59,
+        "direccion": "Sur"
+      },
+      "fotografia": "Anillos de Saturno y búsqueda de Titán; el viento podría dificultar los aumentos elevados.",
+      "tecnica": "Comprobar enfoque, cielo y viento antes de la sesión; los valores fotográficos son puntos de partida.",
+      "sv305": {
+        "estado": "Disponible",
+        "exposicion": "15–40 ms; para lunas tenues 0.5–2 s en tomas separadas",
+        "ganancia": "Media-alta",
+        "formato": "SER 120–180 s",
+        "montaje": "Celestron 114 con Barlow opcional",
+        "procesamiento": "Apilar mejor 20–30 % de cuadros."
+      },
+      "iphone": {
+        "estado": "Disponible",
+        "nativa": "Adaptador rígido al ocular, video 4K/30 o 1080p/60 si disponible; bloqueo AE/AF y exposición reducida.",
+        "manual": "Video planetario 1/60–1/250 s e ISO 25–200 como punto de partida, balance de blancos fijo y enfoque bloqueado.",
+        "requisito": "Adaptador afocal al telescopio. Sin telescopio: N/A para detalles planetarios.",
+        "nota": "La SV305 ofrece mayor control para detalles finos."
+      },
+      "astroshader": {
+        "estado": "N/A",
+        "motivo": "N/A para detalles planetarios finos con series de fotos en AstroShader: usar video planetario o SV305 con SER y apilamiento."
+      }
+    },
+    {
+      "nombre": "Nebulosa de Orión (M42)",
+      "tipo": "Cielo profundo",
+      "horario": "21:00–22:30",
+      "descripcion": "Fotografiar la región de Orión y su nebulosa antes de que salga la Luna. A las 21:00 permanece relativamente baja.",
+      "posicion": {
+        "hora": "21:00",
+        "acimut": 111,
+        "altura": 21,
+        "direccion": "Este-sureste"
+      },
+      "fotografia": "Fotografiar la región de Orión y su nebulosa antes de que salga la Luna. A las 21:00 permanece relativamente baja.",
+      "tecnica": "Comprobar enfoque, cielo y viento antes de la sesión; los valores fotográficos son puntos de partida.",
+      "sv305": {
+        "estado": "Disponible",
+        "exposicion": "1–5 s con seguimiento estable",
+        "ganancia": "Media-alta",
+        "formato": "30–100 cuadros RAW/FITS",
+        "montaje": "Celestron 114, campo limitado al núcleo de M42",
+        "procesamiento": "Apilar, sustraer darks y cuidar saturación del núcleo."
+      },
+      "iphone": {
+        "estado": "Disponible",
+        "nativa": "Trípode, cámara principal 1×, flash apagado, temporizador 3 s y modo Noche máximo disponible.",
+        "manual": "ISO 800–1600, 5–10 s sin seguimiento o 10–20 s con seguimiento, enfoque manual a infinito y balance 3800–4500 K.",
+        "requisito": "Trípode; OpenAstroTracker opcional para seguimiento.",
+        "nota": "El cielo urbano dificulta captar nebulosidad tenue."
+      },
+      "astroshader": {
+        "estado": "Disponible",
+        "exposicion": "5–10 s sin seguimiento; 10–20 s con seguimiento",
+        "iso": "800–1600",
+        "tomas": "50–100",
+        "enfoque": "Manual sobre una estrella brillante",
+        "blancos": "3800–4500 K fijo",
+        "camara": "Principal 1×, trípode, temporizador 3 s",
+        "apilamiento": "Activado; evitar procesado agresivo",
+        "nota": "Ajustar dentro de los límites reales de AstroShader e iOS."
+      }
+    },
+    {
+      "nombre": "Luna gibosa menguante",
+      "tipo": "Lunar",
+      "horario": "23:30–01:30 (lunes)",
+      "descripcion": "La Luna sale a las 22:46 y conviene esperar hasta pasada la medianoche para fotografiar el terminador.",
+      "posicion": {
+        "hora": "00:30 (lunes)",
+        "acimut": 88,
+        "altura": 21,
+        "direccion": "Este"
+      },
+      "fotografia": "La Luna sale a las 22:46 y conviene esperar hasta pasada la medianoche para fotografiar el terminador.",
+      "tecnica": "Comprobar enfoque, cielo y viento antes de la sesión; los valores fotográficos son puntos de partida.",
+      "sv305": {
+        "estado": "Disponible",
+        "exposicion": "1–5 ms",
+        "ganancia": "Baja, histograma 60–75 %",
+        "formato": "SER de 1,000–2,000 cuadros",
+        "montaje": "Celestron 114 a foco primario",
+        "procesamiento": "Apilar mejor 15–30 %; enfocar moderadamente."
+      },
+      "iphone": {
+        "estado": "Disponible",
+        "nativa": "Modo Foto, tocar la Luna, bajar exposición y desactivar modo Noche si sobreexpone; temporizador 3 s.",
+        "manual": "ISO 25–100, 1/250–1/1000 s como punto de partida, foco fijo, 4500–5500 K.",
+        "requisito": "Adaptador al ocular para detalles; sin telescopio fotografiar el disco.",
+        "nota": "La aplicación nativa no ofrece ISO y obturación independientes."
+      },
+      "astroshader": {
+        "estado": "Condicional",
+        "exposicion": "1/250–1/1000 s únicamente si la aplicación admite esa velocidad",
+        "iso": "Mínimo disponible, idealmente 25–100",
+        "tomas": "1–10 de prueba",
+        "enfoque": "Manual sobre borde lunar",
+        "blancos": "4500–5500 K",
+        "camara": "Sin zoom digital excesivo, trípode o adaptador",
+        "apilamiento": "Opcional; evitar saturación",
+        "nota": "Si AstroShader no permite obturación corta, N/A; usar Cámara nativa o SV305."
+      }
+    },
+    {
+      "nombre": "Júpiter y sus lunas galileanas",
+      "tipo": "Planetaria",
+      "horario": "03:30–05:30 (lunes)",
+      "descripcion": "Capturar las bandas de Júpiter y sus satélites; Marte también es visible en la madrugada.",
+      "posicion": {
+        "hora": "04:30 (lunes)",
+        "acimut": 142,
+        "altura": 68,
+        "direccion": "Sureste"
+      },
+      "fotografia": "Capturar las bandas de Júpiter y sus satélites; Marte también es visible en la madrugada.",
+      "tecnica": "Comprobar enfoque, cielo y viento antes de la sesión; los valores fotográficos son puntos de partida.",
+      "sv305": {
+        "estado": "Disponible",
+        "exposicion": "5–15 ms",
+        "ganancia": "Media",
+        "formato": "SER 60–90 s",
+        "montaje": "Celestron 114 + SV305",
+        "procesamiento": "Apilar 20–30 %; evitar saturación y rotación."
+      },
+      "iphone": {
+        "estado": "Disponible",
+        "nativa": "Adaptador rígido al ocular, video 4K/30 o 1080p/60 si disponible; bloqueo AE/AF y exposición reducida.",
+        "manual": "Video planetario 1/60–1/250 s e ISO 25–200 como punto de partida, balance de blancos fijo y enfoque bloqueado.",
+        "requisito": "Adaptador afocal al telescopio. Sin telescopio: N/A para detalles planetarios.",
+        "nota": "La SV305 ofrece mayor control para detalles finos."
+      },
+      "astroshader": {
+        "estado": "N/A",
+        "motivo": "N/A para detalles planetarios finos con series de fotos en AstroShader: usar video planetario o SV305 con SER y apilamiento."
+      }
+    },
+    {
+      "nombre": "Venus al amanecer",
+      "tipo": "Planetaria",
+      "horario": "05:15–06:15 (lunes)",
+      "descripcion": "Intentar captar la fase de Venus telescópicamente, evitando cualquier riesgo de apuntar al Sol.",
+      "posicion": {
+        "hora": "05:30 (lunes)",
+        "acimut": 118,
+        "altura": 23,
+        "direccion": "Este-sureste"
+      },
+      "fotografia": "Intentar captar la fase de Venus telescópicamente, evitando cualquier riesgo de apuntar al Sol.",
+      "tecnica": "Comprobar enfoque, cielo y viento antes de la sesión; los valores fotográficos son puntos de partida.",
+      "sv305": {
+        "estado": "Disponible",
+        "exposicion": "1–5 ms",
+        "ganancia": "Baja",
+        "formato": "SER 60–90 s",
+        "montaje": "Celestron 114 + SV305",
+        "procesamiento": "Evitar saturación y apilar 15–30 %."
+      },
+      "iphone": {
+        "estado": "Disponible",
+        "nativa": "Adaptador rígido al ocular, video 4K/30 o 1080p/60 si disponible; bloqueo AE/AF y exposición reducida.",
+        "manual": "Video planetario 1/60–1/250 s e ISO 25–200 como punto de partida, balance de blancos fijo y enfoque bloqueado.",
+        "requisito": "Adaptador afocal al telescopio. Sin telescopio: N/A para detalles planetarios.",
+        "nota": "La SV305 ofrece mayor control para detalles finos."
+      },
+      "astroshader": {
+        "estado": "N/A",
+        "motivo": "N/A para detalles planetarios finos con series de fotos en AstroShader: usar video planetario o SV305 con SER y apilamiento."
+      }
+    }
+  ],
+  "programa": [
+    {
+      "hora": "18:15",
+      "actividad": "Instalación y revisión de viento"
+    },
+    {
+      "hora": "19:30",
+      "actividad": "Pléyades con AstroShader o cámara nativa"
+    },
+    {
+      "hora": "20:00",
+      "actividad": "Saturno y Titán"
+    },
+    {
+      "hora": "21:15",
+      "actividad": "Orión y M42"
+    },
+    {
+      "hora": "23:45",
+      "actividad": "Luna; esperar que ascienda para mejorar calidad"
+    },
+    {
+      "hora": "00:30",
+      "actividad": "Terminador lunar"
+    },
+    {
+      "hora": "04:30",
+      "actividad": "Júpiter y Marte"
+    },
+    {
+      "hora": "05:30",
+      "actividad": "Venus, con precaución hacia el amanecer"
+    }
+  ],
+  "advertencia": "Guía predictiva, no registro de observaciones. Datos de nubosidad y seeing no confirmados por hora. El viento puede imposibilitar fotografía de alto aumento; asegurar trípode y equipo.",
+  "fuentes": [
+    {
+      "titulo": "Time and Date – Luna",
+      "url": "https://www.timeanddate.com/moon/mexico/ciudad-juarez?month=11"
+    },
+    {
+      "titulo": "Protección Civil Chihuahua",
+      "url": "https://chihuahua.gob.mx/sites/default/atach2/noticias/adjuntos/2026-11/Prev%C3%A9%20Protecci%C3%B3n%20Civil%20ambiente%20fr%C3%ADo%20por%20las%20ma%C3%B1anas%20y%20heladas%20en%20la%20Sierra%20Tarahumara%20para%20el%20fin%20de%20semana.pdf"
+    },
+    {
+      "titulo": "Pronóstico Ciudad Juárez",
+      "url": "https://eltiempo.mx/chihuahua/ciudad-juarez/domingo/"
+    }
+  ]
+}
