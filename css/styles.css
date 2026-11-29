@@ -215,3 +215,9 @@ body::after{content:none!important;display:none!important}
 @media(max-width:700px){
  .shell > .intro{padding:18px 16px 20px;background:rgba(4,10,22,.83)}
 }
+
+/* AstroShader dentro de ajustes iPhone */
+.astroshader-settings{margin-top:20px;padding-top:16px;border-top:1px solid #607394}
+.astroshader-settings h4{color:#f6d99a!important;margin:0 0 14px!important}
+.astroshader-settings .settings-list{grid-template-columns:95px minmax(0,1fr)}
+.astroshader-settings p{line-height:1.65}

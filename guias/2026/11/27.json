@@ -51,6 +51,10 @@
         "formato": "SER de 120–180 s para el disco",
         "montaje": "Foco primario o Barlow 2×, si el seeing lo permite",
         "procesamiento": "Apilar 20–30 % de mejores cuadros; no sobreexponer los anillos."
+      },
+      "astroshader": {
+        "estado": "N/A",
+        "motivo": "Para detalles finos de discos planetarios y sus anillos/bandas, N/A en AstroShader como secuencia de fotos. Es preferible grabar video planetario con una app apropiada o utilizar SV305 con videos SER. Sin telescopio, los planetas son puntos."
       }
     },
     {
@@ -81,6 +85,17 @@
         "formato": "SER, 1,000–2,000 cuadros",
         "montaje": "Foco primario del Celestron 114",
         "procesamiento": "Apilar 15–30 % de cuadros; enfocar sobre el terminador."
+      },
+      "astroshader": {
+        "estado": "Condicional",
+        "exposicion": "1/250–1/1000 s solo si la aplicación permite estos tiempos",
+        "iso": "Mínimo disponible, de preferencia 25–100",
+        "tomas": "1–10 tomas iniciales; apilamiento solo si conserva detalle",
+        "enfoque": "Fijo sobre borde lunar; adaptador al ocular si se buscan cráteres",
+        "blancos": "4500–5500 K",
+        "camara": "Lente sin zoom digital excesivo, trípode o adaptador afocal",
+        "apilamiento": "Opcional; evitar blancos quemados",
+        "nota": "Si AstroShader no permite obturación suficientemente breve, N/A para Luna brillante: usar Cámara nativa o SV305."
       }
     },
     {
@@ -111,6 +126,17 @@
         "formato": "SER, 60–90 s por planeta",
         "montaje": "Celestron 114 + SV305; Barlow 2× opcional",
         "procesamiento": "Apilar 20–30 % de cuadros; grabar planetas por separado."
+      },
+      "astroshader": {
+        "estado": "Condicional",
+        "exposicion": "1/250–1/1000 s solo si la aplicación permite estos tiempos",
+        "iso": "Mínimo disponible, de preferencia 25–100",
+        "tomas": "1–10 tomas iniciales; apilamiento solo si conserva detalle",
+        "enfoque": "Fijo sobre borde lunar; adaptador al ocular si se buscan cráteres",
+        "blancos": "4500–5500 K",
+        "camara": "Lente sin zoom digital excesivo, trípode o adaptador afocal",
+        "apilamiento": "Opcional; evitar blancos quemados",
+        "nota": "Si AstroShader no permite obturación suficientemente breve, N/A para Luna brillante: usar Cámara nativa o SV305."
       }
     },
     {
@@ -137,6 +163,17 @@
       "sv305": {
         "estado": "N/A",
         "motivo": "N/A para encuadrar todo M45 en una sola toma con el Celestron 114 y SV305: el campo es demasiado estrecho. Para regiones parciales: exposiciones de 2–10 s, ganancia media y apilamiento, siempre que exista seguimiento."
+      },
+      "astroshader": {
+        "estado": "Disponible",
+        "exposicion": "5–10 s sin seguimiento; probar 10–20 s con OpenAstroTracker alineado",
+        "iso": "800–1600 (empezar en 800)",
+        "tomas": "40–80 fotos para alinear y apilar",
+        "enfoque": "Manual sobre estrella brillante, con ampliación de vista y focus peaking si aparece",
+        "blancos": "3800–4500 K fijo",
+        "camara": "Principal 1×, trípode y temporizador 3 s",
+        "apilamiento": "Activado; estirar histograma suavemente y corregir fondo sin exagerar",
+        "nota": "Reducir exposición si aparecen trazos. La nebulosidad es mucho más difícil que captar las estrellas."
       }
     }
   ],
@@ -195,6 +232,7 @@
       "https://support.apple.com/es-mx/102519",
       "https://support.apple.com/es-mx/guide/iphone/-iphae1e882a3/ios",
       "https://support.apple.com/es-mx/guide/iphone/-iph3dc593597/ios"
-    ]
+    ],
+    "astroshader": "AstroShader dispone de exposición, ISO, cantidad de capturas apiladas, enfoque, balance de blancos, cámara y temporizador. Los valores indicados son pruebas iniciales, sujetos a límites del hardware y la versión de la aplicación."
   }
 }

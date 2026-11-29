@@ -62,3 +62,7 @@ El fondo global utiliza una versión optimizada y reducida de la fotografía lun
 ## Silueta y fondo lunar
 
 Se añadió `assets/observador-telescopio.svg`, una silueta vectorial de una persona con telescopio situada a la derecha del fondo. El CSS la adapta a pantallas pequeñas y conserva la legibilidad mediante paneles oscuros. La fotografía lunar de fondo actual sigue siendo `assets/luna-fondo.jpg` (miniatura de baja resolución). La composición panorámica generada con mayor resolución deberá cargarse como archivo binario a `assets/` antes de poder activarla en todas las páginas.
+
+## Configuración de AstroShader para iOS
+
+Cada objetivo ahora muestra ajustes de **AstroShader para iOS** dentro del panel iPhone 18 Pro: ISO, exposición, tomas apiladas, enfoque, WB y cámara. El uso planetario de alta resolución está marcado N/A; la Luna es condicional a la exposición mínima admitida. Los valores son recomendaciones iniciales y deben ajustarse al equipo y cielo. Funciones verificadas en https://apps.apple.com/mx/app/astroshader/id6444631986.
