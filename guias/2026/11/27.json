@@ -128,15 +128,8 @@
         "procesamiento": "Apilar 20–30 % de cuadros; grabar planetas por separado."
       },
       "astroshader": {
-        "estado": "Condicional",
-        "exposicion": "1/250–1/1000 s solo si la aplicación permite estos tiempos",
-        "iso": "Mínimo disponible, de preferencia 25–100",
-        "tomas": "1–10 tomas iniciales; apilamiento solo si conserva detalle",
-        "enfoque": "Fijo sobre borde lunar; adaptador al ocular si se buscan cráteres",
-        "blancos": "4500–5500 K",
-        "camara": "Lente sin zoom digital excesivo, trípode o adaptador afocal",
-        "apilamiento": "Opcional; evitar blancos quemados",
-        "nota": "Si AstroShader no permite obturación suficientemente breve, N/A para Luna brillante: usar Cámara nativa o SV305."
+        "estado": "N/A",
+        "motivo": "N/A para captar detalles finos del disco, bandas o satélites mediante apilamiento de fotos en AstroShader. Preferir video planetario con una app apropiada o SV305 con SER; sin telescopio los planetas aparecen como puntos."
       }
     },
     {
