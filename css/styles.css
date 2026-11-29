@@ -146,3 +146,18 @@ body::after {
  body::before {background-size: min(90vw, 360px) auto;background-position: center 22vh}
  body::after {width:75vw;height:46vh;opacity:.4}
 }
+
+/* Figura sólida sin efecto de dibujo técnico; escala proporcionada */
+body::after{
+ width:min(52vw, 720px);
+ height:min(66vh, 570px);
+ right:1vw;
+ opacity:1;
+ background-image:url("../assets/observador-telescopio.svg?v=2");
+ background-size:contain;
+ background-position:right bottom;
+ filter:none;
+}
+@media(max-width:700px){
+ body::after{width:70vw;height:38vh;right:0;opacity:.68}
+}
