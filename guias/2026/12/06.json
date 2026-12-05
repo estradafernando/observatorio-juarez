@@ -1,0 +1,78 @@
+{
+  "fecha": "2026-12-06",
+  "fecha_larga": "Domingo 6 de diciembre de 2026",
+  "titulo": "Júpiter y sus lunas",
+  "resumen": "Noche del sábado al domingo prevista despejada; porcentaje horario de madrugada no verificado.",
+  "luna": {
+    "iluminacion": "5.2 %",
+    "salida": "04:50",
+    "caracteristicas": []
+  },
+  "meteorologia": "Noche del sábado al domingo prevista despejada; porcentaje horario de madrugada no verificado.",
+  "objetivos": [
+    {
+      "nombre": "Júpiter y sus lunas",
+      "horario": "04:00–05:15",
+      "descripcion": "Bandas y lunas galileanas; observar antes del alba.",
+      "tipo": "Planetaria",
+      "posicion": {
+        "hora": "05:00",
+        "acimut": 201,
+        "altura": 72,
+        "direccion": "Suroeste"
+      },
+      "tecnica": "Comprobar enfoque y estabilidad; ajustar exposición según histograma.",
+      "fotografia": "Video planetario",
+      "sv305": {
+        "estado": "Disponible",
+        "exposicion": "5–15 ms",
+        "ganancia": "Media a alta, ajustar histograma",
+        "formato": "SER 60–90 s",
+        "montaje": "Foco primario; Barlow 2× solo para planeta si seeing favorable",
+        "procesamiento": "Apilar mejores 20–30 %"
+      },
+      "iphone": {
+        "estado": "Disponible",
+        "nativa": "Video 4K/30 o 1080p/60 si disponible, AE/AF bloqueado, reducir exposición, sin modo Noche.",
+        "manual": "1/60–1/250 s, ISO 25–400, enfoque fijo, WB 4500–5500 K",
+        "requisito": "Adaptador afocal rígido"
+      },
+      "astroshader": {
+        "estado": "N/A",
+        "motivo": "Preferible video planetario."
+      }
+    }
+  ],
+  "programa": [
+    {
+      "hora": "04:00–05:15",
+      "actividad": "Júpiter y sus lunas"
+    }
+  ],
+  "advertencia": "Pronóstico, no observación. Coordenadas aproximadas calculadas con ascensión recta y declinación aproximadas; verificar en planetario. Seeing no verificado.",
+  "posiciones": {
+    "lugar": "Ciudad Juárez",
+    "latitud": 31.6904,
+    "longitud": -106.4245,
+    "zona_horaria": "America/Ciudad_Juarez",
+    "metodo": "Tiempo sideral y coordenadas ecuatoriales aproximadas",
+    "fuentes": [
+      "https://www.timeanddate.com/astronomy/night/mexico/ciudad-juarez",
+      "https://www.timeanddate.com/moon/mexico/ciudad-juarez?month=12",
+      "https://www.wunderground.com/hourly/mx/ciudad-juarez/date/2026-12-5",
+      "https://www.wunderground.com/forecast/mx/ciudad-ju%C3%A1rez/ICIUDADJ25"
+    ]
+  },
+  "equipo": [
+    "Celestron 114 EQ",
+    "EXOS Nano",
+    "SV305",
+    "iPhone 18 Pro"
+  ],
+  "condiciones": {
+    "ventana": "04:00–05:15",
+    "luz_lunar": "Menguante; salida indicada para la fecha civil; sin Luna en sesiones vespertinas.",
+    "nubosidad": "Noche del sábado al domingo prevista despejada; porcentaje horario de madrugada no verificado.",
+    "seeing": "No verificado"
+  }
+}
