@@ -49,7 +49,7 @@
       "actividad": "Júpiter y sus lunas"
     }
   ],
-  "advertencia": "Pronóstico, no observación. Coordenadas aproximadas calculadas con ascensión recta y declinación aproximadas; verificar en planetario. Seeing no verificado.",
+  "advertencia": "Pronóstico, no observación. Coordenadas aproximadas calculadas con ascensión recta y declinación aproximadas; verificar en planetario. Seeing no verificado. El rango de seeing es una referencia reportada previamente, no una medición ni un valor confirmado para cada hora.",
   "posiciones": {
     "lugar": "Ciudad Juárez",
     "latitud": 31.6904,
@@ -60,7 +60,8 @@
       "https://www.timeanddate.com/astronomy/night/mexico/ciudad-juarez",
       "https://www.timeanddate.com/moon/mexico/ciudad-juarez?month=12",
       "https://www.wunderground.com/hourly/mx/ciudad-juarez/date/2026-12-5",
-      "https://www.wunderground.com/forecast/mx/ciudad-ju%C3%A1rez/ICIUDADJ25"
+      "https://www.wunderground.com/forecast/mx/ciudad-ju%C3%A1rez/ICIUDADJ25",
+      "https://www.meteoblue.com/en/weather/outdoorsports/seeing/ciudad-ju%C3%A1rez_mexico_4013708"
     ]
   },
   "equipo": [
@@ -73,6 +74,6 @@
     "ventana": "04:00–05:15",
     "luz_lunar": "Menguante; salida indicada para la fecha civil; sin Luna en sesiones vespertinas.",
     "nubosidad": "Noche del sábado al domingo prevista despejada; porcentaje horario de madrugada no verificado.",
-    "seeing": "No verificado"
+    "seeing": "Referencia del pronóstico consultado para el fin de semana: 0.69–0.82 segundos de arco en algunos intervalos; no se dispone de desglose horario verificable para esta sesión. Corrientes en altura podrían reducir la estabilidad. Evaluar con una estrella brillante."
   }
 }
