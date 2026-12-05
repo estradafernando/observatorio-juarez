@@ -1,0 +1,84 @@
+{
+  "fecha": "2026-12-04",
+  "fecha_larga": "Viernes 4 de diciembre de 2026",
+  "titulo": "Nebulosa de Orión (M42)",
+  "resumen": "Nubes iniciales, despejando tarde; porcentaje horario no verificado.",
+  "luna": {
+    "iluminacion": "17.6 %",
+    "salida": "02:51",
+    "caracteristicas": []
+  },
+  "meteorologia": "Nubes iniciales, despejando tarde; porcentaje horario no verificado.",
+  "objetivos": [
+    {
+      "nombre": "Nebulosa de Orión (M42)",
+      "horario": "23:30–01:00",
+      "descripcion": "Núcleo brillante y Trapecio; campo amplio con teléfono.",
+      "tipo": "Cielo profundo",
+      "posicion": {
+        "hora": "23:30",
+        "acimut": 151,
+        "altura": 49,
+        "direccion": "Sureste"
+      },
+      "tecnica": "Comprobar enfoque y estabilidad; ajustar exposición según histograma.",
+      "fotografia": "Apilamiento de exposiciones cortas",
+      "sv305": {
+        "estado": "Disponible",
+        "exposicion": "0.2–0.5 s manual; 1–5 s con seguimiento",
+        "ganancia": "Media a alta, ajustar histograma",
+        "formato": "FITS/RAW 200–500 tomas",
+        "montaje": "Foco primario; Barlow 2× solo para planeta si seeing favorable",
+        "procesamiento": "Siril, darks y apilamiento"
+      },
+      "iphone": {
+        "estado": "Disponible",
+        "nativa": "Principal 1×, trípode, modo Noche, temporizador 3 s, flash apagado, ProRAW si disponible.",
+        "manual": "2–8 s, ISO 800–1600, enfoque sobre estrella, WB 3800–4500 K",
+        "requisito": "Trípode"
+      },
+      "astroshader": {
+        "estado": "Disponible",
+        "exposicion": "2–8 s",
+        "iso": "800–1600",
+        "tomas": "80–150",
+        "enfoque": "Manual sobre estrella",
+        "blancos": "4000 K",
+        "camara": "Principal 1×, trípode",
+        "apilamiento": "Alinear y apilar; ajustar fondo"
+      }
+    }
+  ],
+  "programa": [
+    {
+      "hora": "23:30–01:00",
+      "actividad": "Nebulosa de Orión (M42)"
+    }
+  ],
+  "advertencia": "Pronóstico, no observación. Coordenadas aproximadas calculadas con ascensión recta y declinación aproximadas; verificar en planetario. Seeing no verificado.",
+  "posiciones": {
+    "lugar": "Ciudad Juárez",
+    "latitud": 31.6904,
+    "longitud": -106.4245,
+    "zona_horaria": "America/Ciudad_Juarez",
+    "metodo": "Tiempo sideral y coordenadas ecuatoriales aproximadas",
+    "fuentes": [
+      "https://www.timeanddate.com/astronomy/night/mexico/ciudad-juarez",
+      "https://www.timeanddate.com/moon/mexico/ciudad-juarez?month=12",
+      "https://www.wunderground.com/hourly/mx/ciudad-juarez/date/2026-12-5",
+      "https://www.wunderground.com/forecast/mx/ciudad-ju%C3%A1rez/ICIUDADJ25"
+    ]
+  },
+  "equipo": [
+    "Celestron 114 EQ",
+    "EXOS Nano",
+    "SV305",
+    "iPhone 18 Pro"
+  ],
+  "condiciones": {
+    "ventana": "23:30–01:00",
+    "luz_lunar": "Menguante; salida indicada para la fecha civil; sin Luna en sesiones vespertinas.",
+    "nubosidad": "Nubes iniciales, despejando tarde; porcentaje horario no verificado.",
+    "seeing": "No verificado"
+  }
+}
