@@ -1,0 +1,80 @@
+{
+  "fecha": "2026-12-05",
+  "fecha_larga": "Sábado 5 de diciembre de 2026",
+  "titulo": "Pléyades (M45)",
+  "resumen": "0–1 % de nubes previsto entre 21:00 y 23:00; viento 14–16 km/h.",
+  "luna": {
+    "iluminacion": "10.5 %",
+    "salida": "03:50",
+    "caracteristicas": []
+  },
+  "meteorologia": "0–1 % de nubes previsto entre 21:00 y 23:00; viento 14–16 km/h.",
+  "objetivos": [
+    {
+      "nombre": "Pléyades (M45)",
+      "horario": "21:00–23:00",
+      "descripcion": "Cúmulo abierto de campo amplio.",
+      "tipo": "Cielo profundo",
+      "posicion": {
+        "hora": "22:00",
+        "acimut": 120,
+        "altura": 76,
+        "direccion": "Sureste"
+      },
+      "tecnica": "Comprobar enfoque y estabilidad; ajustar exposición según histograma.",
+      "fotografia": "Apilamiento de exposiciones cortas",
+      "sv305": {
+        "estado": "N/A",
+        "motivo": "Campo demasiado estrecho para M45 completo."
+      },
+      "iphone": {
+        "estado": "Disponible",
+        "nativa": "Principal 1×, trípode, modo Noche, temporizador 3 s, flash apagado, ProRAW si disponible.",
+        "manual": "2–8 s, ISO 800–1600, enfoque sobre estrella, WB 3800–4500 K",
+        "requisito": "Trípode"
+      },
+      "astroshader": {
+        "estado": "Disponible",
+        "exposicion": "2–8 s",
+        "iso": "800–1600",
+        "tomas": "80–150",
+        "enfoque": "Manual sobre estrella",
+        "blancos": "4000 K",
+        "camara": "Principal 1×, trípode",
+        "apilamiento": "Alinear y apilar; ajustar fondo"
+      }
+    }
+  ],
+  "programa": [
+    {
+      "hora": "21:00–23:00",
+      "actividad": "Pléyades (M45)"
+    }
+  ],
+  "advertencia": "Pronóstico, no observación. Coordenadas aproximadas calculadas con ascensión recta y declinación aproximadas; verificar en planetario. Seeing no verificado.",
+  "posiciones": {
+    "lugar": "Ciudad Juárez",
+    "latitud": 31.6904,
+    "longitud": -106.4245,
+    "zona_horaria": "America/Ciudad_Juarez",
+    "metodo": "Tiempo sideral y coordenadas ecuatoriales aproximadas",
+    "fuentes": [
+      "https://www.timeanddate.com/astronomy/night/mexico/ciudad-juarez",
+      "https://www.timeanddate.com/moon/mexico/ciudad-juarez?month=12",
+      "https://www.wunderground.com/hourly/mx/ciudad-juarez/date/2026-12-5",
+      "https://www.wunderground.com/forecast/mx/ciudad-ju%C3%A1rez/ICIUDADJ25"
+    ]
+  },
+  "equipo": [
+    "Celestron 114 EQ",
+    "EXOS Nano",
+    "SV305",
+    "iPhone 18 Pro"
+  ],
+  "condiciones": {
+    "ventana": "21:00–23:00",
+    "luz_lunar": "Menguante; salida indicada para la fecha civil; sin Luna en sesiones vespertinas.",
+    "nubosidad": "0–1 % de nubes previsto entre 21:00 y 23:00; viento 14–16 km/h.",
+    "seeing": "No verificado"
+  }
+}
