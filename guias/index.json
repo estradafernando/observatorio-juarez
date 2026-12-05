@@ -79,5 +79,50 @@
         "nombre": "Venus al amanecer"
       }
     ]
+  },
+  {
+    "fecha": "2026-12-04",
+    "fecha_larga": "Viernes 4 de diciembre de 2026",
+    "titulo": "Nebulosa de Orión (M42)",
+    "resumen": "Nubes iniciales, despejando tarde; porcentaje horario no verificado.",
+    "luna": {
+      "iluminacion": "17.6 %",
+      "salida": "02:51"
+    },
+    "objetivos": [
+      {
+        "nombre": "Nebulosa de Orión (M42)"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-05",
+    "fecha_larga": "Sábado 5 de diciembre de 2026",
+    "titulo": "Pléyades (M45)",
+    "resumen": "0–1 % de nubes previsto entre 21:00 y 23:00; viento 14–16 km/h.",
+    "luna": {
+      "iluminacion": "10.5 %",
+      "salida": "03:50"
+    },
+    "objetivos": [
+      {
+        "nombre": "Pléyades (M45)"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-06",
+    "fecha_larga": "Domingo 6 de diciembre de 2026",
+    "titulo": "Júpiter y sus lunas",
+    "resumen": "Noche del sábado al domingo prevista despejada; porcentaje horario de madrugada no verificado.",
+    "luna": {
+      "iluminacion": "5.2 %",
+      "salida": "04:50"
+    },
+    "objetivos": [
+      {
+        "nombre": "Júpiter y sus lunas"
+      }
+    ]
   }
 ]
