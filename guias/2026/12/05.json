@@ -51,7 +51,7 @@
       "actividad": "Pléyades (M45)"
     }
   ],
-  "advertencia": "Pronóstico, no observación. Coordenadas aproximadas calculadas con ascensión recta y declinación aproximadas; verificar en planetario. Seeing no verificado.",
+  "advertencia": "Pronóstico, no observación. Coordenadas aproximadas calculadas con ascensión recta y declinación aproximadas; verificar en planetario. Seeing no verificado. El rango de seeing es una referencia reportada previamente, no una medición ni un valor confirmado para cada hora.",
   "posiciones": {
     "lugar": "Ciudad Juárez",
     "latitud": 31.6904,
@@ -62,7 +62,8 @@
       "https://www.timeanddate.com/astronomy/night/mexico/ciudad-juarez",
       "https://www.timeanddate.com/moon/mexico/ciudad-juarez?month=12",
       "https://www.wunderground.com/hourly/mx/ciudad-juarez/date/2026-12-5",
-      "https://www.wunderground.com/forecast/mx/ciudad-ju%C3%A1rez/ICIUDADJ25"
+      "https://www.wunderground.com/forecast/mx/ciudad-ju%C3%A1rez/ICIUDADJ25",
+      "https://www.meteoblue.com/en/weather/outdoorsports/seeing/ciudad-ju%C3%A1rez_mexico_4013708"
     ]
   },
   "equipo": [
@@ -74,7 +75,9 @@
   "condiciones": {
     "ventana": "21:00–23:00",
     "luz_lunar": "Menguante; salida indicada para la fecha civil; sin Luna en sesiones vespertinas.",
-    "nubosidad": "0–1 % de nubes previsto entre 21:00 y 23:00; viento 14–16 km/h.",
-    "seeing": "No verificado"
+    "nubosidad": "Pronóstico reportado: 21:00 0 %, 22:00 1 %, 23:00 1 %.",
+    "seeing": "Referencia del pronóstico consultado para el fin de semana: 0.69–0.82 segundos de arco en algunos intervalos; no se dispone de desglose horario verificable para esta sesión. Corrientes en altura podrían reducir la estabilidad. Evaluar con una estrella brillante.",
+    "temperatura": "8–9 °C (pronóstico reportado)",
+    "viento": "14–16 km/h (pronóstico reportado)"
   }
 }
