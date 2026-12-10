@@ -1,0 +1,84 @@
+{
+  "fecha": "2026-12-13",
+  "fecha_larga": "Domingo 13 de diciembre de 2026",
+  "titulo": "Lluvia de meteoros Gemínidas",
+  "resumen": "Prioridad meteorológica provisional 3. Eltiempo.mx: despejado 21–23 h, 5–7 °C, viento 2.5–2.9 km/h; Meteored prevé nubes y claros durante el día. Porcentaje horario y madrugada no verificados.",
+  "luna": {
+    "iluminacion": "20.1 %",
+    "salida": "10:23",
+    "puesta": "21:15",
+    "caracteristicas": []
+  },
+  "meteorologia": "Eltiempo.mx: despejado 21–23 h, 5–7 °C, viento 2.5–2.9 km/h; Meteored prevé nubes y claros durante el día. Porcentaje horario y madrugada no verificados.",
+  "objetivos": [
+    {
+      "nombre": "Lluvia de meteoros Gemínidas",
+      "tipo": "Meteoros",
+      "horario": "22:00–04:30 (lunes 14)",
+      "descripcion": "Máximo previsto noche 13–14; NASA recomienda alrededor de 03:00. Radiante casi cenital hacia 02:00; mirar a 40–60° de distancia del radiante.",
+      "posicion": {
+        "hora": "23:30",
+        "acimut": 80,
+        "altura": 60,
+        "direccion": "Este; radiante aproximado"
+      },
+      "tecnica": "Ajustes iniciales sujetos a equipo y condiciones. Si hay nubes, cambiar a la noche despejada o practicar procesamiento.",
+      "fotografia": "Máximo previsto noche 13–14; NASA recomienda alrededor de 03:00. Radiante casi cenital hacia 02:00; mirar a 40–60° de distancia del radiante.",
+      "sv305": {
+        "estado": "N/A",
+        "motivo": "Campo demasiado estrecho para meteoros aleatorios."
+      },
+      "iphone": {
+        "estado": "Disponible",
+        "nativa": "Principal 1× o ultra gran angular si hay suficiente luz, trípode, temporizador 3 s, modo Noche si disponible, flash apagado, HEIF/ProRAW si compatible; repetir fotos, video poco sensible.",
+        "manual": "2–8 s, ISO 800–3200, foco manual a estrellas, WB 3800–4500 K, intervalómetro con mínima pausa",
+        "requisito": "Trípode fijo, sin telescopio."
+      },
+      "astroshader": {
+        "estado": "Disponible con reservas",
+        "exposicion": "2–8 s",
+        "iso": "800–3200",
+        "tomas": "100–300 individuales",
+        "enfoque": "Manual sobre estrella",
+        "blancos": "3800–4500 K fijo",
+        "camara": "Principal 1×, trípode fijo",
+        "apilamiento": "Intervalómetro, guardar originales; no apilar automáticamente meteoros (pueden desaparecer). Seleccionar tomas con meteoros; apilar fondo aparte si se desea."
+      }
+    }
+  ],
+  "programa": [
+    {
+      "hora": "22:00–04:30 (lunes 14)",
+      "actividad": "Lluvia de meteoros Gemínidas"
+    }
+  ],
+  "advertencia": "Pronóstico consultado el 10 de diciembre; ranking provisional por confianza meteorológica, no por importancia astronómica. ISO, obturación, foco y balance manual requieren app compatible; no se garantizan límites del iPhone. Posiciones aproximadas, seeing no verificado.",
+  "posiciones": {
+    "lugar": "Ciudad Juárez",
+    "latitud": 31.69,
+    "longitud": -106.42,
+    "zona_horaria": "America/Ciudad_Juarez",
+    "metodo": "Estimación de coordenadas horizontales por tránsito y coordenadas ecuatoriales; verificar en planetario.",
+    "fuentes": [
+      "https://www.timeanddate.com/astronomy/mexico/ciudad-juarez",
+      "https://eltiempo.mx/chihuahua/ciudad-juarez/horas/",
+      "https://apps.apple.com/mx/app/astroshader/id6444631986",
+      "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
+      "https://www.imo.net/?p=18631",
+      "https://eltiempo.mx/chihuahua/ciudad-juarez/domingo/",
+      "https://www.meteored.mx/ciudad-juarez/fin-de-semana"
+    ]
+  },
+  "equipo": [
+    "Celestron 114 EQ",
+    "EXOS Nano",
+    "SV305",
+    "iPhone 18 Pro"
+  ],
+  "condiciones": {
+    "ventana": "22:00–04:30 (lunes 14)",
+    "luz_lunar": "Creciente 20.1 % al tránsito lunar; puesta 21:15. Interferencia baja o nula después.",
+    "nubosidad": "Eltiempo.mx: despejado 21–23 h, 5–7 °C, viento 2.5–2.9 km/h; Meteored prevé nubes y claros durante el día. Porcentaje horario y madrugada no verificados.",
+    "seeing": "No verificado"
+  }
+}
