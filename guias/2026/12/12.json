@@ -1,0 +1,84 @@
+{
+  "fecha": "2026-12-12",
+  "fecha_larga": "Sábado 12 de diciembre de 2026",
+  "titulo": "Nebulosa de Orión (M42)",
+  "resumen": "Prioridad meteorológica provisional 2. Eltiempo.mx: despejado a las 21 h, 11 °C, viento 12.6 km/h; porcentaje horario y madrugada no verificados.",
+  "luna": {
+    "iluminacion": "12.9 %",
+    "salida": "09:50",
+    "puesta": "20:18",
+    "caracteristicas": []
+  },
+  "meteorologia": "Eltiempo.mx: despejado a las 21 h, 11 °C, viento 12.6 km/h; porcentaje horario y madrugada no verificados.",
+  "objetivos": [
+    {
+      "nombre": "Nebulosa de Orión (M42)",
+      "tipo": "Cielo profundo",
+      "horario": "22:00–00:30",
+      "descripcion": "Núcleo y Trapecio con SV305; campo de Orión con teléfono. Posición aproximada.",
+      "posicion": {
+        "hora": "23:30",
+        "acimut": 169,
+        "altura": 52,
+        "direccion": "Sur"
+      },
+      "tecnica": "Ajustes iniciales sujetos a equipo y condiciones. Si hay nubes, cambiar a la noche despejada o practicar procesamiento.",
+      "fotografia": "Núcleo y Trapecio con SV305; campo de Orión con teléfono. Posición aproximada.",
+      "sv305": {
+        "estado": "Disponible",
+        "exposicion": "0.1–0.3 s sin motor; 1–5 s con seguimiento",
+        "ganancia": "Media-alta, evitar saturación",
+        "formato": "FITS/RAW si disponible, 200–500 tomas",
+        "montaje": "Foco primario sin Barlow; solo núcleo, no nebulosa completa",
+        "procesamiento": "Darks, alineación y apilado en Siril"
+      },
+      "iphone": {
+        "estado": "Disponible",
+        "nativa": "Principal 1×, modo Noche según disponibilidad, temporizador 3 s, flash apagado, ajustar exposición, HEIF o ProRAW si compatible; video N/A.",
+        "manual": "2–8 s, ISO 800–1600, foco manual sobre estrella, WB 3800–4500 K",
+        "requisito": "Trípode, sin telescopio."
+      },
+      "astroshader": {
+        "estado": "Disponible",
+        "exposicion": "2–8 s fijo; 8–15 s con seguimiento si disponible",
+        "iso": "800–1600",
+        "tomas": "80–150",
+        "enfoque": "Manual sobre estrella",
+        "blancos": "3800–4500 K fijo",
+        "camara": "Principal 1×, trípode",
+        "apilamiento": "Alinear y apilar; extracción de fondo y TIFF 16 bits"
+      }
+    }
+  ],
+  "programa": [
+    {
+      "hora": "22:00–00:30",
+      "actividad": "Nebulosa de Orión (M42)"
+    }
+  ],
+  "advertencia": "Pronóstico consultado el 10 de diciembre; ranking provisional por confianza meteorológica, no por importancia astronómica. ISO, obturación, foco y balance manual requieren app compatible; no se garantizan límites del iPhone. Posiciones aproximadas, seeing no verificado.",
+  "posiciones": {
+    "lugar": "Ciudad Juárez",
+    "latitud": 31.69,
+    "longitud": -106.42,
+    "zona_horaria": "America/Ciudad_Juarez",
+    "metodo": "Estimación de coordenadas horizontales por tránsito y coordenadas ecuatoriales; verificar en planetario.",
+    "fuentes": [
+      "https://www.timeanddate.com/astronomy/mexico/ciudad-juarez",
+      "https://eltiempo.mx/chihuahua/ciudad-juarez/horas/",
+      "https://apps.apple.com/mx/app/astroshader/id6444631986"
+    ]
+  },
+  "equipo": [
+    "Celestron 114 EQ",
+    "EXOS Nano",
+    "SV305",
+    "iPhone 18 Pro"
+  ],
+  "condiciones": {
+    "ventana": "22:00–00:30",
+    "luz_lunar": "Creciente 12.9 % al tránsito lunar; puesta 20:18. Interferencia baja o nula después.",
+    "nubosidad": "Eltiempo.mx: despejado a las 21 h, 11 °C, viento 12.6 km/h; porcentaje horario y madrugada no verificados.",
+    "seeing": "No verificado"
+  }
+}
