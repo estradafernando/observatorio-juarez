@@ -124,5 +124,56 @@
         "nombre": "Júpiter y sus lunas"
       }
     ]
+  },
+  {
+    "fecha": "2026-12-11",
+    "fecha_larga": "Viernes 11 de diciembre de 2026",
+    "titulo": "Saturno",
+    "resumen": "Prioridad meteorológica provisional 1. Weather Underground: 0 % de nubes de 18 a 23 h; viento 6–8 km/h. Seeing no verificado.",
+    "luna": {
+      "iluminacion": "7.2 %",
+      "salida": "09:12",
+      "puesta": "19:20",
+      "caracteristicas": []
+    },
+    "objetivos": [
+      {
+        "nombre": "Saturno"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-12",
+    "fecha_larga": "Sábado 12 de diciembre de 2026",
+    "titulo": "Nebulosa de Orión (M42)",
+    "resumen": "Prioridad meteorológica provisional 2. Eltiempo.mx: despejado a las 21 h, 11 °C, viento 12.6 km/h; porcentaje horario y madrugada no verificados.",
+    "luna": {
+      "iluminacion": "12.9 %",
+      "salida": "09:50",
+      "puesta": "20:18",
+      "caracteristicas": []
+    },
+    "objetivos": [
+      {
+        "nombre": "Nebulosa de Orión (M42)"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-13",
+    "fecha_larga": "Domingo 13 de diciembre de 2026",
+    "titulo": "Lluvia de meteoros Gemínidas",
+    "resumen": "Prioridad meteorológica provisional 3. Eltiempo.mx: despejado 21–23 h, 5–7 °C, viento 2.5–2.9 km/h; Meteored prevé nubes y claros durante el día. Porcentaje horario y madrugada no verificados.",
+    "luna": {
+      "iluminacion": "20.1 %",
+      "salida": "10:23",
+      "puesta": "21:15",
+      "caracteristicas": []
+    },
+    "objetivos": [
+      {
+        "nombre": "Lluvia de meteoros Gemínidas"
+      }
+    ]
   }
 ]
