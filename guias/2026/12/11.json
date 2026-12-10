@@ -1,0 +1,79 @@
+{
+  "fecha": "2026-12-11",
+  "fecha_larga": "Viernes 11 de diciembre de 2026",
+  "titulo": "Saturno",
+  "resumen": "Prioridad meteorológica provisional 1. Weather Underground: 0 % de nubes de 18 a 23 h; viento 6–8 km/h. Seeing no verificado.",
+  "luna": {
+    "iluminacion": "7.2 %",
+    "salida": "09:12",
+    "puesta": "19:20",
+    "caracteristicas": []
+  },
+  "meteorologia": "Weather Underground: 0 % de nubes de 18 a 23 h; viento 6–8 km/h. Seeing no verificado.",
+  "objetivos": [
+    {
+      "nombre": "Saturno",
+      "tipo": "Planetaria",
+      "horario": "18:45–20:00",
+      "descripcion": "Anillos y disco; posición estimada cerca del tránsito, extrapolada del 10 de diciembre.",
+      "posicion": {
+        "hora": "19:15",
+        "acimut": 180,
+        "altura": 56,
+        "direccion": "Sur"
+      },
+      "tecnica": "Ajustes iniciales sujetos a equipo y condiciones. Si hay nubes, cambiar a la noche despejada o practicar procesamiento.",
+      "fotografia": "Anillos y disco; posición estimada cerca del tránsito, extrapolada del 10 de diciembre.",
+      "sv305": {
+        "estado": "Disponible",
+        "exposicion": "15–40 ms",
+        "ganancia": "Media-alta; histograma 50–70 %",
+        "formato": "SER, 10–30 s sin motor; 90–180 s con seguimiento",
+        "montaje": "Foco primario, Barlow 2× solo con buen seeing",
+        "procesamiento": "AutoStakkert, mejores 15–30 %"
+      },
+      "iphone": {
+        "estado": "Disponible",
+        "nativa": "Principal 1×, video 1080p/60 o 4K/30 si disponible, AE/AF bloqueado, bajar exposición, sin modo Noche; iniciar sin tocar el montaje durante captura.",
+        "manual": "1/60–1/125 s, ISO 100–800, foco fijo, WB 4500–5500 K",
+        "requisito": "Adaptador afocal rígido al ocular; sin telescopio N/A para anillos."
+      },
+      "astroshader": {
+        "estado": "N/A",
+        "motivo": "Preferir video planetario de alta cadencia."
+      }
+    }
+  ],
+  "programa": [
+    {
+      "hora": "18:45–20:00",
+      "actividad": "Saturno"
+    }
+  ],
+  "advertencia": "Pronóstico consultado el 10 de diciembre; ranking provisional por confianza meteorológica, no por importancia astronómica. ISO, obturación, foco y balance manual requieren app compatible; no se garantizan límites del iPhone. Posiciones aproximadas, seeing no verificado.",
+  "posiciones": {
+    "lugar": "Ciudad Juárez",
+    "latitud": 31.69,
+    "longitud": -106.42,
+    "zona_horaria": "America/Ciudad_Juarez",
+    "metodo": "Estimación de coordenadas horizontales por tránsito y coordenadas ecuatoriales; verificar en planetario.",
+    "fuentes": [
+      "https://www.timeanddate.com/astronomy/mexico/ciudad-juarez",
+      "https://eltiempo.mx/chihuahua/ciudad-juarez/horas/",
+      "https://apps.apple.com/mx/app/astroshader/id6444631986",
+      "https://www.wunderground.com/hourly/mx/ciudad-juarez/date/2026-12-11"
+    ]
+  },
+  "equipo": [
+    "Celestron 114 EQ",
+    "EXOS Nano",
+    "SV305",
+    "iPhone 18 Pro"
+  ],
+  "condiciones": {
+    "ventana": "18:45–20:00",
+    "luz_lunar": "Creciente 7.2 % al tránsito lunar; puesta 19:20. Interferencia baja o nula después.",
+    "nubosidad": "Weather Underground: 0 % de nubes de 18 a 23 h; viento 6–8 km/h. Seeing no verificado.",
+    "seeing": "No verificado"
+  }
+}
